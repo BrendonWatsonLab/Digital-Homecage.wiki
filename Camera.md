@@ -12,8 +12,7 @@ We will use HomeCageScan (a commercial rodent behavioral analysis software), whi
 
 ### Components:
 
-1. [Camera: CABR133, 1280 x 1024 1/2" Monochrome CMOS USB3 Camera Basler Ace U acA1300-200um](https://machinevisionstore.com/Catalog/Details/970)
-Camera Software/Camera Settings
+1. [Camera: CABR133, 1280 x 1024 1/2" Monochrome CMOS USB3 Camera Basler Ace U acA1300-200um](https://machinevisionstore.com/Catalog/Details/970) Camera Software/Camera Settings
 2. [Lens: LSBR200, 1/2.5" 4 mm 5 MegaPixel Lens, Basler C125-0418-5M](https://machinevisionstore.com/Catalog/Details/1461)
 3. [IR filter: FRMS208, NIR Bandpass Filter, 46.0 mm Thread Midwest Optical Filters](https://machinevisionstore.com/catalog/details/5896)
 4. [Lens adapter for IR filter: LSBR903, Filter Adapter for Basler Lens](https://machinevisionstore.com/Catalog/Details/1467)
