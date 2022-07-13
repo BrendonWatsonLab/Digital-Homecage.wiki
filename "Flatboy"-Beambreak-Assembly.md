@@ -1,5 +1,5 @@
 # Description:
-This beambreak assembly is an alternative to the [Port Beambreak Assembly](https://wiki.med.umich.edu/display/WatsonLabBB/Port+Beambreak+Assembly) that more easily fits into the foodports alongside the water port beambreaks.
+This beambreak assembly is an alternative to the [Port Beambreak Assembly]() that more easily fits into the foodports alongside the water port beambreaks.
 
 It's formed from:
 
