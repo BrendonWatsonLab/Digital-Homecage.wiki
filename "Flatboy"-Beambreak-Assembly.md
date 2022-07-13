@@ -5,6 +5,8 @@ It's formed from:
 
 **PART**
 
+TO DO: CREATE A PAGE FOR EACH OF THE PARTS BELOW AND LINK THE GITHUB PAGE BY PUTTING IT INSIDE THE PARANTHESES
+
 3x [Male 3-Pin Connector]()
 
 1x [220 Ohm Resistor]()
