@@ -1,5 +1,6 @@
 # Components 
 
+[- Acrylic Light Diffuser Panel](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Acrylic-Light-Diffuser-Panel)
 
 [- Behavioral Box Hardware Info Master Diagram](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Behavioral-Box-Info-Master-Diagram)
 
