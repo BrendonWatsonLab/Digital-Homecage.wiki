@@ -22,7 +22,7 @@
 
      **The order of files on this list determines the order of analysis for HCS. Double-check that this order is correct!**
 
-8) Click "Write to Session File". Name the File "Session" or "BB##Expt##Cohort##Session##".
+8) Click "Write to Session File". Name the File "SessionFile##" or "BB##Expt##Cohort##Session##".
 
 
 
