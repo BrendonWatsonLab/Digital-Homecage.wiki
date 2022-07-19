@@ -20,7 +20,7 @@
 
      The earliest video file should be on top, and the next video file should be under that and so on..
 
-8) Click "Write to Session File".
+8) Click "Write to Session File". Name the File "Session" or "BB##Expt##Cohort##Session##".
 
 
 
