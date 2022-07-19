@@ -18,7 +18,9 @@
 
 7) Verify that the videos that show up are in chronological order from top to bottom.
 
-     The earliest video file should be on top, and the next video file should be under that and so on..
+     The earliest video file should be on top, and the next video file should be under that and so on.
+
+     **The order of files on this list determines the order of analysis for HCS **
 
 8) Click "Write to Session File". Name the File "Session" or "BB##Expt##Cohort##Session##".
 
