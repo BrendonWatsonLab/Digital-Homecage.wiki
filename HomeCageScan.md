@@ -1,1 +1,1 @@
-[1. Creating a session using SessMaker](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Creating-a-session-using-SessMaker
+[- 1. Creating a session using SessMaker](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Creating-a-session-using-SessMaker
