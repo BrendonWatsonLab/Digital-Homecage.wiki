@@ -1,4 +1,11 @@
-Name: 3mm IR Beambreak
+# 3mm IR Beambreak
 Shortname: RunningWheelBeambreak
 
-Ordering Link: https://www.adafruit.com/product/2167
+**Ordering Link**
+https://www.adafruit.com/product/2167
+
+**Description**
+
+**Subcomponents**
+
+**Connectors**
