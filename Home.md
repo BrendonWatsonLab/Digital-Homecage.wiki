@@ -6,6 +6,8 @@
 
 [- Arduino](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino)
 
+[- Barrel Jack Breakout - Female](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Barrel-Jack-Breakout---Female)
+
 [- Behavioral Box Hardware Info Master Diagram](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Behavioral-Box-Info-Master-Diagram)
 
 [- Camera](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Camera)
