@@ -12,7 +12,16 @@
 
 [- Camera](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Camera)
 
-[- 12V Arduino Barrel Jack Wire Assembly]()
+
+***
+
+[- Circuit Panel Assembly]()
+
+> [12V Arduino Barrel Jack Wire Assembly]()
+
+
+***
+
 
 [- Screws]()
 
