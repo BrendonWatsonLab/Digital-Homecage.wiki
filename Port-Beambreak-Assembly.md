@@ -23,8 +23,8 @@ Connects to the Motorshield Assembly via the Male 3-Pin Connector.
 Optical Switch 
 Optical Switch Image
 
-Name: Optical Switch 
-Shortname: Optical Switch 
+Name: Optical Switch    
+Shortname: Optical Switch  
 Part #: .852-GP1A57HRJ00F?
 
 Ordering Link: https://www.mouser.com/ProductDetail/Sharp-Microelectronics/GP1A57HRJ00F?qs=sGAEpiMZZMunSJzOHbijljSc6Gx9NxGB
@@ -35,8 +35,8 @@ Description: A black optical switch photointerruptor that's used for detecting m
 Photo Interrupter Breakout Board 
 ![Photo Interrupter Breakout Board Image](<img width="232" alt="Screen Shot 2022-07-28 at 2 37 28 PM" src="https://user-images.githubusercontent.com/109760457/181613073-67edf051-15f5-4c08-afbb-eeabc37b9112.png">)
 
-Name: Photo Interrupter Breakout Board
-Shortname: Photo Interrupter Breakout Board 
+Name: Photo Interrupter Breakout Board. 
+Shortname: Photo Interrupter Breakout Board   
 Part #: .474-BOB-09322
 
 Ordering Link: https://www.mouser.com/ProductDetail/SparkFun/BOB-09322?qs=sGAEpiMZZMuWWq7rhECaKT9OgWmy%252b1r9fDrzoGKiRBo%3D
