@@ -42,7 +42,7 @@ Ordering Link: https://www.mouser.com/ProductDetail/Sharp-Microelectronics/GP1A5
 
 Description: A black optical switch photointerruptor that's used for detecting mouse nosepokes at the ports.
 
-## Photo Interrupter Breakout Board 
+# Photo Interrupter Breakout Board 
 Photo Interrupter Breakout Board 
 ![Photo Interrupter Breakout Board Image](<img width="232" alt="Screen Shot 2022-07-28 at 2 37 28 PM" src="https://user-images.githubusercontent.com/109760457/181613073-67edf051-15f5-4c08-afbb-eeabc37b9112.png">)
 
