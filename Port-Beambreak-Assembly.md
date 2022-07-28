@@ -30,4 +30,29 @@ IR LEDs On:
 Black Side over sensor: 4.921
 Gold Side over sensor: 4.922
 
-# Header 1
+# Optical Switch 
+Optical Switch 
+Optical Switch Image
+
+Name: Optical Switch 
+Shortname: Optical Switch 
+Part #: .852-GP1A57HRJ00F?
+
+Ordering Link: https://www.mouser.com/ProductDetail/Sharp-Microelectronics/GP1A57HRJ00F?qs=sGAEpiMZZMunSJzOHbijljSc6Gx9NxGB
+
+Description: A black optical switch photointerruptor that's used for detecting mouse nosepokes at the ports.
+
+## Photo Interrupter Breakout Board 
+Photo Interrupter Breakout Board 
+![Photo Interrupter Breakout Board Image](<img width="232" alt="Screen Shot 2022-07-28 at 2 37 28 PM" src="https://user-images.githubusercontent.com/109760457/181613073-67edf051-15f5-4c08-afbb-eeabc37b9112.png">)
+
+Name: Photo Interrupter Breakout Board
+Shortname: Photo Interrupter Breakout Board 
+Part #: .474-BOB-09322
+
+Ordering Link: https://www.mouser.com/ProductDetail/SparkFun/BOB-09322?qs=sGAEpiMZZMuWWq7rhECaKT9OgWmy%252b1r9fDrzoGKiRBo%3D
+
+Description: Used to attach the Optical Switch to the 220 Ohm resistor and finally to the Male 3-Pin Connector. 
+
+
+
