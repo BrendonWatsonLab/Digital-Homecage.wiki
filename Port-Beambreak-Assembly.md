@@ -5,6 +5,7 @@ To chronically track food and water consumption and preference, nose-pokes must 
 
 Name: Port Beambreak Assembly
 Shortname: Port Beambreak
+
 Subcomponents:
 - Optical Switch
 - Photo Interrupter Breakout Board
@@ -18,17 +19,6 @@ Name  Description
 Description:
 A complete beambreak assembly to detect nosepokes in one of the ports.
 Connects to the Motorshield Assembly via the Male 3-Pin Connector.
-
-Notes:
-IR Beambreak Sensor Analog Value Ranges: (Testing done on August 8th, 2019)
-IR LEDs Off:
-4:28pm, 8/8/2019 Sunlight: 4.921
-Black Side over sensor: 0.0222
-Gold Side over sensor: 4.9218
-IR LEDs On:
-4:28pm, 8/8/2019 Sunlight: 4.920
-Black Side over sensor: 4.921
-Gold Side over sensor: 4.922
 
 # Optical Switch 
 Optical Switch 
