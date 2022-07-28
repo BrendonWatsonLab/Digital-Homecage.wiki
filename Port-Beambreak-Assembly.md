@@ -11,7 +11,6 @@ Subcomponents:
 - Photo Interrupter Breakout Board
 
 Connectors:
-Name  Description
 - "PWR" Red wire, 5V Power
 - "GND" Green wire, GND
 - "SIG" White wire, Signal
