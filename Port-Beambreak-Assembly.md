@@ -3,7 +3,8 @@
 Modified from I.Cerda Thesis:
 To chronically track food and water consumption and preference, nose-pokes must be detected at the four water or food dispensing ports located inside the mouse cage. To that end, our system employs four Beambreak Assemblies, one at each dispensing port, comprised of an optical switch photointerruptor relying on infrared light (Mouser Electronics), a male 3-pin connector that interfaces with the female connectors of the Motor Shield Assembly, and a 220 Ω current-limiter resistor to protect the infrared LED. When the mouse introduces its nose in one of the ports fitted with the photointerruptor, the assembly generates a digital output signal that is picked up by the Motor Shield Assembly and it triggers the corresponding dispensing action as outlined in the Arduino-Motor Shield Construct section.
 
-Name: Port Beambreak Assembly   
+Name: Port Beambreak Assembly  
+ 
 Shortname: Port Beambreak
 
 
@@ -25,7 +26,9 @@ Optical Switch
 Optical Switch Image
 
 Name: Optical Switch    
+
 Shortname: Optical Switch  
+
 Part #: .852-GP1A57HRJ00F?
 
 Ordering Link: https://www.mouser.com/ProductDetail/Sharp-Microelectronics/GP1A57HRJ00F?qs=sGAEpiMZZMunSJzOHbijljSc6Gx9NxGB
@@ -36,8 +39,10 @@ Description: A black optical switch photointerruptor that's used for detecting m
 Photo Interrupter Breakout Board 
 ![Photo Interrupter Breakout Board Image](<img width="232" alt="Screen Shot 2022-07-28 at 2 37 28 PM" src="https://user-images.githubusercontent.com/109760457/181613073-67edf051-15f5-4c08-afbb-eeabc37b9112.png">)
 
-Name: Photo Interrupter Breakout Board      
-Shortname: Photo Interrupter Breakout Board   
+Name: Photo Interrupter Breakout Board 
+     
+Shortname: Photo Interrupter Breakout Board
+   
 Part #: .474-BOB-09322
 
 Ordering Link: https://www.mouser.com/ProductDetail/SparkFun/BOB-09322?qs=sGAEpiMZZMuWWq7rhECaKT9OgWmy%252b1r9fDrzoGKiRBo%3D
