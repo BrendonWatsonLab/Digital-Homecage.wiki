@@ -17,7 +17,7 @@
 
 ***
 
-[- Circuit Panel Assembly]()
+[- Circuit Panel Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Circut-Panel-Assembly)
 
 > [12V Arduino Barrel Jack Wire Assembly]()
 
