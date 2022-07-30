@@ -14,6 +14,7 @@
 
 [- Camera](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Camera)
 
+[- Clear Mouse Cage](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Clear-Mouse-Cage)
 
 ***
 
