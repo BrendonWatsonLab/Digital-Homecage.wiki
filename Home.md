@@ -16,6 +16,8 @@
 
 [- Clear Mouse Cage](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Clear-Mouse-Cage)
 
+[- Exterior Encasement](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Exterior-Encasement)
+
 ***
 
 [- Circuit Panel Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Circut-Panel-Assembly)
