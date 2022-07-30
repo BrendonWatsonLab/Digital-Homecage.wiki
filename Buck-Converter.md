@@ -1,6 +1,8 @@
 # Buck Converter
 
-[TOC]
+Introduction
+
+[[_TOC_]]
 
 **Images in bag, top view, side view**
 
