@@ -19,6 +19,8 @@ We will use HomeCageScan (a commercial rodent behavioral analysis software), whi
 
 ***
 
+**Images needed**
+
 ### 3-D Print files for camera tripod:
 
 **Image needed**
