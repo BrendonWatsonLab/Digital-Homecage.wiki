@@ -10,6 +10,8 @@
 
 [- Behavioral Box Hardware Info Master Diagram](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Behavioral-Box-Info-Master-Diagram)
 
+[- Buck Converter](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Buck-Converter)
+
 [- Camera](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Camera)
 
 
