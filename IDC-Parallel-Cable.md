@@ -14,9 +14,9 @@ Ordering link (through Digikey): [https://www.digikey.com/product-detail/en/3m/M
 
 The first pin is defined as the one nearest the edge of the cable marked with the red line.
 
-The Arduino Subsystem (Arduino Mega) has a 2 x 18 inch female socket that the Arduino Subsystem sockets onto.
+The Arduino Subsystem ([Arduino Mega](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino)) has a 2 x 18 inch female socket that the Arduino Subsystem sockets onto.
 
-|Arduino Mega Digital Pin Number | Ribbon Cable Wire Number | Labjack Port|
+|[Arduino Mega](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino) Digital Pin Number | Ribbon Cable Wire Number | Labjack Port|
 |-- | -- | --|
 |- | 1 | -|
 |- | 2 | -|
