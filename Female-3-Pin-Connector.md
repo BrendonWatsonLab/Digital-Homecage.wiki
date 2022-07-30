@@ -9,3 +9,25 @@ Ordering Link: [https://www.amazon.com/gp/product/B00NBSH4CA/ref=ox_sc_act_title
 ***
 
 ### Connectors
+
+|Name | Description|
+|-----|------------|
+|Red|Red wire|
+|Green|Green wire|
+|White|White wire|
+|Female 3-Pin|Black Female 3-Pin Connector|
+
+***
+
+### Description
+A female connector that breaks out into three wires. Connects to Male 3-Pin Connector **Make Link**
+
+Follows the following convention:
+
+|Wire Color|Convention|
+|----------|----------|
+|White|Signal|
+|Green|Ground (GND,0V)|
+|Red|Power, 5V|
+
+
