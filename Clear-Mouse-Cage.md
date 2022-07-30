@@ -1,5 +1,3 @@
-# Clear Mouse Cage
-
 Shortname: Cage
 
 Ordering link:
