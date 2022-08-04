@@ -1,6 +1,7 @@
 # Arduino Subsystem
 
 Name: Arduino Subsystem
+
 Shortname: ArduinoSubsyst
 
 Description:
@@ -14,7 +15,9 @@ ensuring food and water are dispensed. The arduino relays information to the Lab
 IDC parallel cable.
 
 Ordering Link:
+
 Subcomponents:
+
 Connectors:
 
 Question: Clarify this. The arduino tells the labjack of both beambreaks and dispenses, but dispenses aren't an
