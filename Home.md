@@ -20,6 +20,8 @@
 
 [- Female 3-Pin Connector](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Female-3-Pin-Connector)
 
+[- IDC Parallel Cable](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/IDC-Parallel-Cable)
+
 [- Port Beambreak Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Port-Beambreak-Assembly)
 
 [- Running Wheel System (RUNSYS)](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Running-Wheel-System-(RUNSYS))
