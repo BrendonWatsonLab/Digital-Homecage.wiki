@@ -44,6 +44,10 @@
 
 # Software
 
+[- Actigraphy](https://github.com/BrendonWatsonLab/Actigraphy)
+
+> [ also requires the develop branch of PhoWatsonCommonMatlab](https://github.com/BrendonWatsonLab/PhoWatsonCommonMatlab/tree/develop)
+
 [- HandBrakeBatchBeast]()
 
 [- HomeCageScan](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/HomeCageScan)
