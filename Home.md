@@ -1,6 +1,6 @@
 # Components 
 
-[- TD Screws]()
+[- **TD** Screws]()
 
 [- 3mm IR Breambreak](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/3mm-IR-Breambreak)
 
