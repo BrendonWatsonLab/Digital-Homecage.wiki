@@ -91,5 +91,5 @@
 
 [- TODO Most Recent 3D Print Designs]()
 
-[- Custom EIB board for Ephys]
+[- Custom EIB board for Ephys](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/WIP:-Custom-EIB-board-for-Ephys)
 
