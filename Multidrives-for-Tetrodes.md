@@ -1,8 +1,8 @@
 ### Parts:
 
-[Multidrive_inches]https://user-images.githubusercontent.com/83973317/200408213-64e6ac19-ed9e-4c1b-803d-897bc86d69d9.mov
+![Multidrive_inches]https://user-images.githubusercontent.com/83973317/200408213-64e6ac19-ed9e-4c1b-803d-897bc86d69d9.mov
 
-[Thumbnut_V.2_inches]https://user-images.githubusercontent.com/83973317/200408194-874c3a24-7348-46ab-b2f3-f08442f199d0.mov
+![Thumbnut_V.2_inches]https://user-images.githubusercontent.com/83973317/200408194-874c3a24-7348-46ab-b2f3-f08442f199d0.mov
 
 ### Design Files:
 
