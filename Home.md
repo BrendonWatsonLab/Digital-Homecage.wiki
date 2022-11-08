@@ -79,7 +79,7 @@
 
 [- Actigraphy](https://github.com/BrendonWatsonLab/Actigraphy)
 
-> [ also requires the develop branch of PhoWatsonCommonMatlab](https://github.com/BrendonWatsonLab/PhoWatsonCommonMatlab/tree/develop)
+> [ Requires the develop branch of PhoWatsonCommonMatlab](https://github.com/BrendonWatsonLab/PhoWatsonCommonMatlab/tree/develop)
 
 [- HandBrakeBatchBeast]()
 
