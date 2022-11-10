@@ -1,40 +1,6 @@
 # Components 
 
-[- **TD** Screws (6 x 3_4 and 8 x 2_Drywall)]()
 
-[- **TD** Barrel Jack Breakout - Male]()
-
-[- **TD** Flatboy Breakbreak Assembly]()
-
-[- **TD** Infrared LED Strip]()
-
-[- **TD** Labjack]()
-
-[- **TD** Luer-Lock Connectors (mispelled in sharepoint as leur)]()
-
-[- **TD** Male 3-Pin Connector]()
-
-[- **TD** MAS-Pro Stripboard]()
-
-[- **TD** Motor]()
-
-[- **TD** Passivated 18-8 Stainless Steel Pan Head Phillips Screws M3 x 0.5mm Thread, 60 mm Long]()
-
-[- **TD** Power Supply]()
-
-[- **TD** Red Solderable Breadboard Mini]()
-
-[- **TD** Solenoid]()
-
-[- **TD** Tygon Water Tubing]()
-
-[- **TD** Visible LED Strip]()
-
-[- **TD** Visible Light Relay]()
-
-[- **TD** Water Syringe]()
-
-[- **TD** White Barrel Jack 2-Conductor Cable Assembly]()
 
 [- 3mm IR Breambreak](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/3mm-IR-Breambreak)
 
