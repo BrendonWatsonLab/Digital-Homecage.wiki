@@ -65,3 +65,4 @@
 
 [- Multidrives for Tetrodes]() 
 
+[- TO DO: WIRING SETUP FOR NICOLETTE'S EPHYS BOXES](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/TO-DO:-Nicolette-Ephys-Box-setup)
