@@ -37,10 +37,13 @@ Wiring that connects the basler camera to INTAN recording system.
 
 2) Wire Meanings:
 
-a) Brown wire (labelled as BB##a): Takes 5V from pulse generator to the camera for the start/stop signal each hour. Solder male ____ to the end of the wire to make connecting easier. This wire is Line 3 in PYLON software. 
+     a) Brown wire (labelled as BB##a): Takes 5V from pulse generator to the camera for the start/stop signal each hour. Solder male ____ to the end of 
+     the wire to make connecting easier. This wire is Line 3 in PYLON software. 
 
-b) Green wire (labelled as BB##b ): Connects camera to an INTAN digitial in port. Gives INTAN the timestamps of each frame recorded by the camera. This wire is Line 4 in the PYLON software.
+     b) Green wire (labelled as BB##b ): Connects camera to an INTAN digitial in port. Gives INTAN the timestamps of each frame recorded by the camera. 
+     This wire is Line 4 in the PYLON software.
 
-c) White wire (labelled as BB##c): Connects the camera to a GROUND port on the INTAN. (Need to clarify this-> Pin 6 hardware. Functions as GND for direct-coupled GPIO)
+     c) White wire (labelled as BB##c): Connects the camera to a GROUND port on the INTAN. (Need to clarify this-> Pin 6 hardware. Functions as GND for 
+     direct-coupled GPIO)
 
 
