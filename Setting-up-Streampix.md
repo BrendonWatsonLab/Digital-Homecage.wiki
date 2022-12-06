@@ -4,7 +4,7 @@ a) Download Basler Pylon v.6.2 from here: [https://www.baslerweb.com/en/download
 
 b) Download Basler Pylon runtime from here: [https://www.baslerweb.com/en/downloads/software-downloads/runtime-pylon-6-2-0-windows/](https://www.baslerweb.com/en/downloads/software-downloads/runtime-pylon-6-2-0-windows/)
 
-### DOWNLOAD STREAMPIX
+### 2) DOWNLOAD STREAMPIX
 
 a) Download Driver Installer for WIBU keys (Streampix USB product keys): [https://www.norpix.com/Download/CodeMeterRuntime.exe](https://www.norpix.com/Download/CodeMeterRuntime.exe)
 
