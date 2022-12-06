@@ -51,7 +51,7 @@
 
 [- HomeCageScan](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/HomeCageScan)
 
-[- StreamPix Setup]()
+[- StreamPix Setup](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Setting-up-Streampix)
 
 
 
