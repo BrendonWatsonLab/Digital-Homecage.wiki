@@ -7,8 +7,23 @@ To chronically track food and water consumption and preference, nose-pokes must 
 
 # Food Beambreaks (aka FlatBoy beambreaks):
 
-### Wiring Diagram:
+### FlatBoy Wiring Diagram:
 ![FlatboyBeambreak Simple Diagram](https://user-images.githubusercontent.com/83973317/205415367-1fd5def8-859f-46ad-bec4-f7c523493266.jpg)
+
+<details>
+<summary> Assembly Instructions:</summary>
+<br>
+
+1) Get 3x Male 3pin connectors.
+<img src="https://user-images.githubusercontent.com/83973317/206590517-519d6efe-e8ad-40e8-8446-f15c29ec9323.jpg" width="250" height="250" />
+
+2) Remove the white wire from one of the 3-pin connectors (you can just pull it out).
+<img src="https://user-images.githubusercontent.com/83973317/206591478-76930139-0967-4efd-86fa-2c83c637b109.jpg" width="250" height="250" />
+
+3) 
+
+</details>
+
 
 ***
 
