@@ -17,10 +17,25 @@ To chronically track food and water consumption and preference, nose-pokes must 
 1) Get 3x Male 3pin connectors.
 <img src="https://user-images.githubusercontent.com/83973317/206590517-519d6efe-e8ad-40e8-8446-f15c29ec9323.jpg" width="250" height="250" />
 
-2) Remove the white wire from one of the 3-pin connectors (you can just pull it out).
+2) Remove the WHITE wire from one of the 3-pin connectors (you can just pull it out).
 <img src="https://user-images.githubusercontent.com/83973317/206591478-76930139-0967-4efd-86fa-2c83c637b109.jpg" width="250" height="250" />
 
-3) 
+3) To this first 3-pin connector that is missing a WHITE wire, solder a 220 Ohm resistor to the GREEN wire. 
+<img src="https://user-images.githubusercontent.com/83973317/206591691-fe50f98f-c745-4c4f-aa5f-d2a47feb5686.jpg" width="250" height="250" />
+
+4) Solder the other end of the 220 Ohm resistor to the GREEN wire of a second 3-pin connector.
+<img src="https://user-images.githubusercontent.com/83973317/206591924-d7d84ffc-ac76-4d46-aeb7-766d1c01a7ae.jpg" width="250" height="250" />
+
+5) Solder the WHITE wire of a third 3-pin connector such that it BYPASSES the resistor and connects to the GREEN wire of the second 3-pin connector.
+<img src="https://user-images.githubusercontent.com/83973317/206592129-8ae49fc4-5733-4154-9600-0e72512011a1.jpg" width="250" height="250" />
+
+6) Solder the WHITE wire of the second 3-pin connector to the GREEN wire of the third 3-pin connector.
+<img src="https://user-images.githubusercontent.com/83973317/206592348-31f39497-5c19-44ac-b268-ff3eb759db53.jpg" width="250" height="250" />
+
+7) Solder the RED wires of the first, second, and third 3-pin connector together.
+<img src="https://user-images.githubusercontent.com/83973317/206592466-35692c6d-9d4a-42a6-862a-de0c3c4d9a96.jpg" width="250" height="250" />
+
+
 
 </details>
 
