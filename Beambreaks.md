@@ -46,7 +46,12 @@ To chronically track food and water consumption and preference, nose-pokes must 
 
 ***
 
-## Components:
+<details>
+<summary>COMPONENTS:</summary>
+<br>
+
 - [Optical Switch, Part #852-GP1A57HRJ00F](https://www.mouser.com/ProductDetail/Sharp-Microelectronics/GP1A57HRJ00F?qs=sGAEpiMZZMunSJzOHbijljSc6Gx9NxGB) : A black optical switch photointerruptor that's used for detecting mouse nosepokes at the ports.
 - [Photo Interrupter Breakout Board, Part #474-BOB-09322](https://www.mouser.com/ProductDetail/SparkFun/BOB-09322?qs=sGAEpiMZZMuWWq7rhECaKT9OgWmy%252b1r9fDrzoGKiRBo%3D) : Used to attach the Optical Switch to a 220 Ohm resistor and finally to a Male 3-Pin Connector. USED FOR WATER BEAMRBEAKS ONLY.
 - [220 Ohm resistor](https://www.amazon.com/EDGELEC-Resistor-Tolerance-Resistance-Optional/dp/B07HDGF48W/ref=sr_1_3?crid=3EI4HQAFL1T6R&keywords=220+ohm+resistor&qid=1667333379&qu=eyJxc2MiOiIyLjczIiwicXNhIjoiMi45NCIsInFzcCI6IjIuNzkifQ%3D%3D&sprefix=220+ohm+resistor%2Caps%2C86&sr=8-3)     
+
+</details>
