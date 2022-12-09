@@ -32,7 +32,7 @@ To chronically track food and water consumption and preference, nose-pokes must 
 6) Solder the WHITE wire of the second 3-pin connector to the GREEN wire of the third 3-pin connector.
 <img src="https://user-images.githubusercontent.com/83973317/206592348-31f39497-5c19-44ac-b268-ff3eb759db53.jpg" width="250" height="250" />
 
-7) Solder the RED wires of the first, second, and third 3-pin connector together.
+7) Solder the RED wires of the first, second, and third 3-pin connectors together.
 <img src="https://user-images.githubusercontent.com/83973317/206592466-35692c6d-9d4a-42a6-862a-de0c3c4d9a96.jpg" width="250" height="250" />
 
 
