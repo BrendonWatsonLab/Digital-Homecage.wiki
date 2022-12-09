@@ -68,3 +68,7 @@ I want to save the changes I made above to User Set 1.
 2) User Set Default -> User Set 1
 3) User Set Save -> Execute
 4) User Set Load -> Execute
+
+To activate Streampix:
+
+First Follow instructions [here](https://www.norpix.com/support/wibu.php) to activate the USB dongle key and streampix software:
