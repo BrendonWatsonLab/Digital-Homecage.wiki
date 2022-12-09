@@ -53,3 +53,18 @@ Cameras must be properly set up with Basler Pylon before they can be used with s
 NOTE: PYLON is extremely annoying with regards to how it handles scroll wheel inputs. You could change settings without even noticing while scrolling down a page. DO NOT USE SCROLL WHEEL WITH PYLON.
 
 Image format Control: While Binning Horizontal Mode and Binning Vertical Mode are set to "Average" Change the Binning Horizontal values to 2. This should change the resolution (width and height in image format control) to 640x512
+
+Acquisition Control: Exposure time is set to 5000.00us
+Make sure the "Enable Acquisition" Check box is CHECKED. Change Acquisition Frame Rate to 30.
+
+Digital I/O control: Line selector -> Line 4 
+Line mode -> Output
+Line Source -> Exposure Active
+Line Inverter-> Box is CHECKED
+
+User Set Control: Allows you to save these settings, as well as control the default settings that the camera loads when it's unplugged/re-plugged.
+I want to save the changes I made above to User Set 1.
+1) User Set Selector -> User Set 1
+2) User Set Default -> User Set 1
+3) User Set Save -> Execute
+4) User Set Load -> Execute
