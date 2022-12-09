@@ -46,4 +46,10 @@ Wiring that connects the basler camera to INTAN recording system.
      c) White wire (labelled as BB##c): Connects the camera to a GROUND port on the INTAN. (Need to clarify this-> Pin 6 hardware. Functions as GND for 
      direct-coupled GPIO)
 
+PYLON SETTINGS:
 
+Cameras must be properly set up with Basler Pylon before they can be used with streampix.
+
+NOTE: PYLON is extremely annoying with regards to how it handles scroll wheel inputs. You could change settings without even noticing while scrolling down a page. DO NOT USE SCROLL WHEEL WITH PYLON.
+
+Image format Control: While Binning Horizontal Mode and Binning Vertical Mode are set to "Average" Change the Binning Horizontal values to 2. This should change the resolution (width and height in image format control) to 640x512
