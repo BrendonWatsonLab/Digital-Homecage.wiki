@@ -5,7 +5,9 @@ To chronically track food and water consumption and preference, nose-pokes must 
 
 # Water Beambreaks:
 
-# Food Beambreaks (aka FlatBoy beambreaks):
+<details>
+<summary>Food Beambreaks (aka FlatBoy):</summary>
+<br>
 
 ### FlatBoy Wiring Diagram:
 ![FlatboyBeambreak Simple Diagram](https://user-images.githubusercontent.com/83973317/205415367-1fd5def8-859f-46ad-bec4-f7c523493266.jpg)
@@ -38,6 +40,8 @@ To chronically track food and water consumption and preference, nose-pokes must 
 
 
 </details>
+</details>
+
 
 
 ***
