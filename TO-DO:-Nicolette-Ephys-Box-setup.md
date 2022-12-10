@@ -46,7 +46,7 @@ Wiring that connects the basler camera to INTAN recording system.
      c) White wire (labelled as BB##c): Connects the camera to a GROUND port on the INTAN. (Need to clarify this-> Pin 6 hardware. Functions as GND for 
      direct-coupled GPIO)
 
-PYLON SETTINGS:
+# PYLON SETTINGS:
 
 Cameras must be properly set up with Basler Pylon before they can be used with streampix.
 
@@ -69,7 +69,7 @@ I want to save the changes I made above to User Set 1.
 3) User Set Save -> Execute
 4) User Set Load -> Execute
 
-To activate Streampix:
+# To activate Streampix:
 
 First Follow instructions [here](https://www.norpix.com/support/wibu.php) to activate the USB dongle key and streampix software. Streampix license MUST be activated before you can actually see the camera feed on streampix software:
 
