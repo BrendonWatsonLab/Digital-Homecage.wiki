@@ -72,3 +72,5 @@ I want to save the changes I made above to User Set 1.
 To activate Streampix:
 
 First Follow instructions [here](https://www.norpix.com/support/wibu.php) to activate the USB dongle key and streampix software:
+
+Then, follow Lezio Bueno's tutorials on setting up the streampix environment: [https://drive.google.com/drive/folders/1UsHu8wqjX_w_g1SUQhUc7NcvFjpvGYbF?usp=sharing](https://drive.google.com/drive/folders/1UsHu8wqjX_w_g1SUQhUc7NcvFjpvGYbF?usp=sharing)
