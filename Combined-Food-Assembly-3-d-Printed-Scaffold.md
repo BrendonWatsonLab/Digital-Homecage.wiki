@@ -1,5 +1,6 @@
 
-![v 14 Combined Food Assembly](https://user-images.githubusercontent.com/83973317/210457728-f5640a8b-c286-431b-89ab-d7339360074a.jpg)
+<img src ="https://user-images.githubusercontent.com/83973317/210457728-f5640a8b-c286-431b-89ab-d7339360074a.jpg" width="250"
+height="250" />
 
 
 ### 3-d Print Part for Mice Boxes:
