@@ -20,7 +20,7 @@
 
 [- Clear Mouse Cage](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Clear-Mouse-Cage)
 
-[- Combined Food Assembly 3-d Printed Scaffold]()
+[- Combined Food Assembly 3-d Printed Scaffold](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Combined-Food-Assembly-3-d-Printed-Scaffold)
 
 [- Exterior Encasement](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Exterior-Encasement)
 
