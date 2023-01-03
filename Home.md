@@ -30,6 +30,8 @@
 
 [- Running Wheel System (RUNSYS)](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Running-Wheel-System-(RUNSYS))
 
+[- Visible LED Acrylic Housing]()
+
 [- Water Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Water-Subsystem)
 
 ***
