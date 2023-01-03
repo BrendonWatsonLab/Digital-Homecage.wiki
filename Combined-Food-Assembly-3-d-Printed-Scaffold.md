@@ -3,7 +3,7 @@
 height="250" />
 
 
-### 3-d Print Part for Mice Boxes:
+### 3-d Print Parts for Mice Boxes:
 
 -[Pho Combined Food Assembly- Skeleton - 14 SolidWorks File](https://drive.google.com/file/d/1cdpJTCp0yhEzUqjyf0eSBDQhJd0Z2n78/view?usp=share_link)
 
@@ -11,4 +11,4 @@ height="250" />
 
 -[All Files including old versions/prototypes](https://drive.google.com/drive/folders/1WFLdXdW-WPwitU3-2h3JkiicQhVHlWgK?usp=sharing)
 
-### 3-d Print Part for Rat Boxes:
+### 3-d Print Parts for Rat Boxes:
