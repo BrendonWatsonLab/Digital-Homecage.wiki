@@ -5,7 +5,7 @@ height="500" />
 
 - [1/8 in thick White Plexiglass Acrylic Sheet #2447](https://www.delviesplastics.com/p/2447_Translucent_White.html)
 
-- [Visible LED strip]()
+- [SMD2835 Tape Light Visible LED strip](https://www.amazon.com/Flexible-Kitchen-Christmas-Non-waterproof-Daylight/dp/B00HSF65MC)
 
 ### Construction:
 
