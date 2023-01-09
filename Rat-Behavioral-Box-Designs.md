@@ -1,0 +1,17 @@
+<details>
+<summary>Quote For Rat Behavioral Boxes:</summary>
+<br>
+
+3 SHEETS: 16.25'' X 38.0'' X 3/4'' THICK WHITE EXPANDED FOAM PVC
+SHEETS (SINTRA BRAND)
+
+3 SHEETS: 17'' X 40.25’' X 3/4'' THICK WHITE EXPANDED FOAM PVC
+SHEETS (SINTRA BRAND)
+
+1 SHEETS: 39.5'' X 40.25'' X 3/4'' THICK WHITE EXPANDED FOAM PVC
+SHEETS (SINTRA BRAND)
+
+1 SHEETS: 38.0'' X 40.25'' X 3/4'' THICK WHITE EXPANDED FOAM PVC
+SHEETS (SINTRA BRAND)
+
+This gets you 1 rat behavioral box with some leftover pieces.
