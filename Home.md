@@ -28,7 +28,7 @@
 
 [- IDC Parallel Cable](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/IDC-Parallel-Cable)
 
-[- Labjack]()
+[- Labjack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/_new)
 
 [- Port Beambreak Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Port-Beambreak-Assembly)
 
