@@ -36,7 +36,7 @@ b) Download Basler Pylon runtime from here: [https://www.baslerweb.com/en/downlo
 
 For video recording WITHOUT electrophysiology:
 
-Bandicam video recording software: [https://www.bandicam.com/](https://www.bandicam.com/)
+Purchase the full version of Bandicam video recording software (~$45): [https://www.bandicam.com/](https://www.bandicam.com/)
 
 For video recording WITH electrophysiology:
 
