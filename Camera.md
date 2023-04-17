@@ -26,4 +26,10 @@ We will use HomeCageScan (a commercial rodent behavioral analysis software), whi
 
 **Image needed**
 
+### Software/Drivers needed:
 
+### 1) DOWNLOAD BASLER PYLON FIRST:
+
+a) Download Basler Pylon v.6.2 from here: [https://www.baslerweb.com/en/downloads/software-downloads/software-pylon-6-2-0-windows/](https://www.baslerweb.com/en/downloads/software-downloads/software-pylon-6-2-0-windows/)
+
+b) Download Basler Pylon runtime from here: [https://www.baslerweb.com/en/downloads/software-downloads/runtime-pylon-6-2-0-windows/](https://www.baslerweb.com/en/downloads/software-downloads/runtime-pylon-6-2-0-windows/)
