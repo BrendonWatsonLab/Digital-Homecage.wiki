@@ -40,4 +40,4 @@ Purchase the full version of Bandicam video recording software (~$45; 1 license 
 
 **For video recording WITH electrophysiology:**
 
-Purchase Streampix8
+Purchase Streampix8 (~$1495; 4 (or maybe even more) cameras per license/computer.)
