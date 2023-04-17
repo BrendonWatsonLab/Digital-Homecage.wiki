@@ -14,7 +14,7 @@ We will use HomeCageScan (a commercial rodent behavioral analysis software), whi
 3. [IR filter: FRMS208, NIR Bandpass Filter, 46.0 mm Thread Midwest Optical Filters](https://machinevisionstore.com/catalog/details/5896)
 4. [Lens adapter for IR filter: LSBR903, Filter Adapter for Basler Lens](https://machinevisionstore.com/Catalog/Details/1467)
 5. [Data and power cable for camera: CABR133](https://www.edmundoptics.com/p/usb-30-locking-cable-3m-length/29172/)
-
+6. Camera stand: 3D printed.  URL: TBD
 
 ***
 
