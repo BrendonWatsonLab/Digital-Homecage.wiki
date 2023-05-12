@@ -1,3 +1,7 @@
+# Getting Started
+
+[- How to do daily checks] 
+
 # Components 
 
 
