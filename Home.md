@@ -1,6 +1,6 @@
 # Getting Started
 
-[- How to do daily checks] 
+[- How to do daily checks](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/How-to-do-daily-checks) 
 
 # Components 
 
