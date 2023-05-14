@@ -53,7 +53,7 @@
 
 # Software
 
-[- Actigraphy](https://github.com/BrendonWatsonLab/Actigraphy)
+[- Actigraphy](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Actigraphy)
 
 > [ Requires the develop branch of PhoWatsonCommonMatlab](https://github.com/BrendonWatsonLab/PhoWatsonCommonMatlab/tree/develop)
 
