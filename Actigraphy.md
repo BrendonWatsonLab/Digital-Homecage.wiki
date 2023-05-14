@@ -22,9 +22,17 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
      ```
 </detail>
 
-     
+4. Change GeneralOutputsPath to where the tables, plots, and merged_actigraphy folders should be saved.</br>
+     <details>
+     <summary> Example: </summary>
+     <br> If you want tables and plots C:\Documents\Experiment01\Cohort01\Actigraphy Results:
 
-3. 
+     ```matlab
+     GeneralOutputsPath = 'C:\Documents\Experiment01\Cohort01\Actigraphy Results';
+     ```
+</detail>
+
+
 
 
 
