@@ -41,3 +41,7 @@ Estimated Runtime: <5 minutes per box.
 Estimated Runtime: <1 minute per box.
 </details>
 
+
+***
+
+### Detailed explanation of each step:
