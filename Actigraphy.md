@@ -22,6 +22,24 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
      ```
 </detail>
 
+3. Change BBParenthPath such that it is the folder which contains all other BB folders.</br>
+     <details>
+     <summary> Example: </summary>
+     <br>
+
+     If C:\Documents\Experiment01\Cohort01\Videos contains videos for each Behavioral Box/Digital Homecage in individual folders like so:</br>
+
+     BB01</br>
+
+     BB02</br>
+
+     BB03</br>
+
+     ```matlab
+     GeneralOutputsPath = 'C:\Documents\Experiment01\Cohort01\Videos';
+     ```
+</detail>
+
 4. Change GeneralOutputsPath to where the tables, plots, and merged_actigraphy folders should be saved.</br>
      <details>
      <summary> Example: </summary>
