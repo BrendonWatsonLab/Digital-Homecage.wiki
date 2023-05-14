@@ -4,11 +4,10 @@
 
 <details>
 <summary> Building Digital Homecages </summary>
-<br>
 
-[- Mice](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
+* [Mice](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
 
-[- Rats]()
+* [Rats]()
 
 </details>
 
