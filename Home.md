@@ -2,6 +2,16 @@
 
 [- How to do daily checks](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/How-to-do-daily-checks) 
 
+<details>
+<summary> Building Digital Homecages </summary>
+<br>
+
+[- Mice]()
+
+[- Rats]()
+
+</details>
+
 # Components 
 
 
