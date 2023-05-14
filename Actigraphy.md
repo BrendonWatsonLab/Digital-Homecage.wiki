@@ -17,7 +17,7 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
      <summary> Example: </summary>
      <br> If you want FoundVideoFiles.mat to be saved in C:\Documents\Experiment01\Cohort01:
 
-     ```
+     ```matlab
      FoundVideoFilesPath = 'C:\Documents\Experiment01\Cohort01';
      ```
 </detail>
