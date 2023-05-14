@@ -5,9 +5,9 @@
 <details>
 <summary> Building Digital Homecages </summary>
 
-* [Mice](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
+* [For Mice](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
 
-* [Rats]()
+* [For Rats]()
 
 </details>
 
