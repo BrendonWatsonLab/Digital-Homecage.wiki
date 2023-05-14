@@ -2,6 +2,32 @@ The actigraphy code can be found [here](https://github.com/BrendonWatsonLab/Acti
 
 Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](https://github.com/BrendonWatsonLab/PhoWatsonCommonMatlab/tree/develop) to be downloaded as well.
 
+
+***
+
+
+### How to run Actigraphy:
+(as of 5.14.23)
+
+1. Open ActigraphyRun.m
+
+2. Change FoundVideoFilesPath to the where FoundVideoFiles.mat should be saved.<br>
+     (More details about FoundVideoFiles.mat and the other variables and functions used in actigraphy below)
+     <details>
+     <summary> Example: </summary>
+     <br> If you want FoundVideoFiles.mat to be saved in C:\Documents\Experiment01\Cohort01:
+
+     ```
+     FoundVideoFilesPath = 'C:\Documents\Experiment01\Cohort01';
+     ```
+</detail>
+
+     
+
+3. 
+
+
+
 ***
 
 ### Summary of Actigraphy Steps:
@@ -44,4 +70,3 @@ Estimated Runtime: <1 minute per box.
 
 ***
 
-### Detailed explanation of each step:
