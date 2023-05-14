@@ -6,7 +6,7 @@
 <summary> Building Digital Homecages </summary>
 <br>
 
-[- Mice]()
+[- Mice](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
 
 [- Rats]()
 
