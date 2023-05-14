@@ -10,34 +10,34 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
 <details>
 <summary>1) BatchProcessVideoFileAnalyzer.m</summary>
 <br>
-BatchProcessVideoFileAnalyzer.m iterates over .mp4 video files produced by the Digital Homecages, and creates an output FoundVideoFiles.mat data file containing a list of video files and metadata about them. Next, it uses this list of found video files to loop through them and compute actigraphy data for each of them. This data is saved out to a video-specific actigraphy file (meaning 1 per video) in the actigraphy directory/bbID folder. It tries not to over-write previous results, and it stores a list of the videos that have been processed in a variable named all_videos_output_data stored within FoundVideoFiles.mat.
 
+> BatchProcessVideoFileAnalyzer.m iterates over .mp4 video files produced by the Digital Homecages, and creates an output FoundVideoFiles.mat data file containing a list of video files and metadata about them. Next, it uses this list of found video files to loop through them and compute actigraphy data for each of them. This data is saved out to a video-specific actigraphy file (meaning 1 per video) in the actigraphy directory/bbID folder. It tries not to over-write previous results, and it stores a list of the videos that have been processed in a variable named all_videos_output_data stored within FoundVideoFiles.mat.<br>
 Estimated Runtime: ~1hr per 4hr video
+
 </details>
 
 <details>
 <summary>2) CombineActigraphyOutputResults.m </summary>
 <br>
-CombineActigraphyOutputResults.m loops over the per-video actigraphy produced in the previous stage to produce a concatenated actigraphy file named "MergedBoxActigraphyData_BB00.mat", where 00 is the BBID. The result will be one actigraphy file per box/Digital Homecage. The structure of the output is similar to the form of the FoundVideoFiles.mat in terms of its variables, which it was inspired by.
-The current boxes included in processing can be changed by setting the corresponding entry in "current_included_bbIDs" to true or false.
 
+> CombineActigraphyOutputResults.m loops over the per-video actigraphy produced in the previous stage to produce a concatenated actigraphy file named "MergedBoxActigraphyData_BB00.mat", where 00 is the BBID. The result will be one actigraphy file per box/Digital Homecage. The structure of the output is similar to the form of the FoundVideoFiles.mat in terms of its variables, which it was inspired by.
+The current boxes included in processing can be changed by setting the corresponding entry in "current_included_bbIDs" to true or false.<br>
 Estimated Runtime: <10 minutes per box.
 </details>
 
 <details>
 <summary>3) ProduceActigraphyFinalOutputTable.m</summary>
 <br>
-Loads the raw actigraphy data vectors from the concatenated file produced in the previous step, and builts a MATLAB "timetable" structure from them to allow for efficient binning and processing of data. It optionally saves out a MergedBoxActigraphyData_BB00_Timetables.mat file just in case you don't want to repeat this step for multiple analysis. The runtime of this step is fairly low compared to the others though. Finally, it bins and analyzes the timetable and produces the final plots for variables of interest.
 
+> Loads the raw actigraphy data vectors from the concatenated file produced in the previous step, and builts a MATLAB "timetable" structure from them to allow for efficient binning and processing of data. It optionally saves out a MergedBoxActigraphyData_BB00_Timetables.mat file just in case you don't want to repeat this step for multiple analysis. The runtime of this step is fairly low compared to the others though. Finally, it bins and analyzes the timetable and produces the final plots for variables of interest.<br>
 Estimated Runtime: <5 minutes per box.
 </details>
 
 <details>
 <summary>4) ProduceActigraphyFinalPutputPlots.m</summary>
-Loads the binned timetable files produced in the previous step, and plots them.
-
-Estimated Runtime: <1 minute per box.
 <br>
 
+> Loads the binned timetable files produced in the previous step, and plots them.<br>
+Estimated Runtime: <1 minute per box.
 </details>
 
