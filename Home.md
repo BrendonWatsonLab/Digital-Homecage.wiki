@@ -55,8 +55,6 @@
 
 [- Actigraphy](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Actigraphy)
 
-> [ Requires the develop branch of PhoWatsonCommonMatlab](https://github.com/BrendonWatsonLab/PhoWatsonCommonMatlab/tree/develop)
-
 [- HandBrakeBatchBeast]()
 
 [- HomeCageScan](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/HomeCageScan)
