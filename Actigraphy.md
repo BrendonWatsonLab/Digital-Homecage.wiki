@@ -25,7 +25,8 @@ Estimated Runtime: <10 minutes per box.
 <details>
 <summary>3) ProduceActigraphyFinalOutputTable.m</summary>
 <br>
-</details>
+Loads the raw actigraphy data vectors from the concatenated file produced in the previous step, and builts a MATLAB "timetable" structure from them to allow for efficient binning and processing of data. It optionally saves out a MergedBoxActigraphyData_BB00_Timetables.mat file just in case you don't want to repeat this step for multiple analysis. The runtime of this step is fairly low compared to the others though. Finally, it bins and analyzes the timetable and produces the final plots for variables of interest.
+Estimated Runtime: <5 minutes per box.
 </details>
 <details>
 <summary>4) ProduceActigraphyFinalPutputPlots.m
