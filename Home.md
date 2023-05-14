@@ -1,11 +1,20 @@
 # Getting Started
 
-[How to do daily checks](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/How-to-do-daily-checks) 
-
 <details>
 <summary> Building Digital Homecages </summary>
 
 * [For Mice](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
+
+* [For Rats](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Rats)
+
+</details>
+
+<details>
+<summary> How to do daily checks </summary>(https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/How-to-do-daily-checks) 
+
+* [For Mice (non-ephys)]()
+
+* [For Mice (with ephys headstages)]()
 
 * [For Rats]()
 
