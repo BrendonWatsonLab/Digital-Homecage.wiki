@@ -2,7 +2,7 @@ Suggested Sections: <br>
 1a) Putting together PVC foam panels for outer shell.<br>
 1b) Adding lid, screwing in hinges, adding hydraulics (all components should be linked to where we can purchase them, lmk if something isn't in the components section).<br>
 1c) Drilling holes for wiring and air tubing on front panel.<br>
-2a) Soldering Electronics.<br>
+2a) Soldering Electronics(or make this a diff sections?).<br>
 2b) Attaching Electronics to the boxes.<br>
 3a) Cutting Holes into plastic cages for running wheel, food dispensers.
 3b) Drilling holes in cage lid for airflow.
