@@ -38,3 +38,5 @@ After screwing in screws, add washers (add type here) and hexnuts(link to hexnut
 <img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/3127c52c-7e72-47bd-ab6d-42afe0b7cd06" width="510" height="512"/><br>
 Screw in the handle(link) to the top lid, opposite of the hinges.
 
+<img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/fa36f768-4ab5-409a-ab7e-f86f046849c1" width='582" height="604"/><br>
+For the front panel hydraulic, it can help to draw a grid after determining where the center of the disc for the hydraulic should go, then aligning one of the screw holes in the disk with the bottom line of the grid, then tracing the other screw holes
