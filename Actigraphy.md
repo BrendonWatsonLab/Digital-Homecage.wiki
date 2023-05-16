@@ -116,7 +116,7 @@ Then we calculate the absolute value of the difference between the current greys
 ```matlab
 inter_frame_change = abs(curr_greyscale_frame - prev_greyscale_frame);
 ```
-To get the number of pixels that had a >1 pixel value between the previous frame and current frame:
+To get the number of pixels that had a >1 pixel value between the previous frame and current frame (aka the number of pixels that changed):
 
 ```matlab
 results.num_changed_pixels(i) = sum((inter_frame_change > 1),'all');
