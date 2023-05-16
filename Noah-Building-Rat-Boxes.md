@@ -23,3 +23,6 @@ Akil box building Hydraulic step 1. Attach disk to the shorter arm with flat scr
 <img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/d7d38eb6-4a8e-4fd5-945c-a190962eea9d" width="409" height="545"/><br>
 Result of installing hydraulics step 1
 
+<img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/de8d3d9e-566e-4941-bf0a-075fdfee93f1"  width="700" height="340"/><br>
+Drill two small holes 6 3/8” and 7 9/16” on the top panel. The depth of these holes should be approx, 1 in.
+
