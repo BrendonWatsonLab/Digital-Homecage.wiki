@@ -35,6 +35,6 @@ To determine where the center of the hydraulic disc will go on the front panel, 
 <img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/4863026a-d84c-4a0b-9d42-43cef1f97a4b" width="548" height="414"/><br>
 After screwing in screws, add washers (add type here) and hexnuts(link to hexnuts in component page) to both the front and top panels and tighten.
 
-<img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/3127c52c-7e72-47bd-ab6d-42afe0b7cd06" width="510 height="512"/><br>
+<img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/3127c52c-7e72-47bd-ab6d-42afe0b7cd06" width="510" height="512"/><br>
 Screw in the handle(link) to the top lid, opposite of the hinges.
 
