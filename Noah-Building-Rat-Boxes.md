@@ -14,3 +14,6 @@ Screw in plastic piece housing the electronics such that the top edge of the pie
 <img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/2599828d-427a-4aa8-9817-123c65742388" width="400" height="400" /> <br>
 Use a 1 in hole saw drill a hole where the center of the hole is 13 in from the side and 2 7/8 in from the bottom of the box. You’ll have to burr the hole slightly to make it large enough such that the tube for airflow will fit snugly
 
+<img src ="drilling_notches_after_hydraulic_installation](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/91130e1b-9fb6-4ace-9528-6bd4b20edeed" width="400" height="400" /> <br>
+After installing the hydraulics, shave off a bit of the side wall (get measurements for this, how far into the wall?) with a drill to make sure lid closes properly
+
