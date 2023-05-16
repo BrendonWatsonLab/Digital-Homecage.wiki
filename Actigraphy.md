@@ -122,3 +122,7 @@ To get the number of pixels that had a >1 change in pixel value between the prev
 results.num_changed_pixels(i) = sum((inter_frame_change > 1),'all');
 ```
 
+To get the total change in pixels between the previous frame and current frame (aka the mangitude in change in pixel values between the current frame and previous frame)
+```matlab
+results.num_changed_pixels(i) = sum((inter_frame_change > 1),'all');
+```
