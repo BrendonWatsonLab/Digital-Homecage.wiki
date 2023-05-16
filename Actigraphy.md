@@ -112,12 +112,12 @@ NOTE: MATLAB's readFrame reads the next available frame.
 
 Next, we read frame #2 and get the inverted image. 
 
-Then we calculate the absolute value of the difference between the current greyscale frame and the previous greyscale frame.
+Then we calculate the absolute value of the difference between the current greyscale frame and the previous greyscale frame. 
 ```matlab
 inter_frame_change = abs(curr_greyscale_frame - prev_greyscale_frame);
 ```
-
 To get the number of pixels that changed between the previous frame and current frame:
+
 ```matlab
 results.num_changed_pixels(i) = sum((inter_frame_change > 1),'all');
 ```
