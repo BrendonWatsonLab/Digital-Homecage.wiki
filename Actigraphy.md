@@ -106,4 +106,4 @@ curr_greyscale_frame = imcomplement(rgb2gray(readFrame(v, 'native')));
 <
 <img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/6c602309-4b6e-4478-8c19-19c0c0f9c1f0" width="638" height="509"/><br>
 >
-Next, we set this frame #1 as the previous frame so we can calculate the number of pixels that change between frame #1 and frame #2
+Next, we set this frame #1 as the previous frame so when we iterate to the next frame, we can calculate the number of pixels that change between frame #1 and frame #2
