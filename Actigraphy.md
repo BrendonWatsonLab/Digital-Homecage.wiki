@@ -98,7 +98,7 @@ Estimated Runtime: <1 minute per box.
 
 Main Run of Actigraphy in BatchAnalyzeVideo.m:
 
-Here is the first frame of an example video (imshow(readFrame(v,'native')):<br>
+Here is the **first** frame of an example video (imshow(readFrame(v,'native')):<br>
 <img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/c0cb1797-16b4-4a54-a157-5d7f8070e2d2" width="637" height="510"/><br>
 
 Next, we look invert the image with 
@@ -106,3 +106,4 @@ curr_greyscale_frame = imcomplement(rgb2gray(readFrame(v, 'native')));
 <
 <img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/6c602309-4b6e-4478-8c19-19c0c0f9c1f0" width="638" height="509"/><br>
 >
+Next, we set this frame #1 as the previous frame so we can calculate the number of pixels that change between frame #1 and frame #2
