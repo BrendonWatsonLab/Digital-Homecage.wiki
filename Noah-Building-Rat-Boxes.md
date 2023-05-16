@@ -11,3 +11,6 @@ Suggested Sections: <br>
 <img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/e9889003-1443-4fae-b08b-c4ffa38d968f" width="400" height="400" /> <br>
 Screw in plastic piece housing the electronics such that the top edge of the piece is 5 1/2 in from the top of the side panel and the side of the plastic piece is 5 in from the side of the panel.
 
+<img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/2599828d-427a-4aa8-9817-123c65742388" width="400" height="400" /> <br>
+Use a 1 in hole saw drill a hole where the center of the hole is 13 in from the side and 2 7/8 in from the bottom of the box. You’ll have to burr the hole slightly to make it large enough such that the tube for airflow will fit snugly
+
