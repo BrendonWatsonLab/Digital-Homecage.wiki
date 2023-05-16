@@ -26,6 +26,8 @@ Result of installing hydraulics step 1
 <img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/de8d3d9e-566e-4941-bf0a-075fdfee93f1"  width="700" height="340"/><br>
 Drill two small holes 6 3/8” and 7 9/16” on the top panel. The depth of these holes should be approx, 1 in. Hexnuts used: "Mach SCRW NUT 10-24Z 110224778"
 
-<img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/f1ff054e-796c-4309-871b-1139f1fb10ca" width="496" height="525"/><br>
-To determine where the center of the hydraulic disc will go on the front panel, measure 4 1/16 in from side edge of panel front panel, and 4 11/16 in from the top edge of the front panel. As long as the center of the hydraulic disc is correct, where you drill the 3 holes for support screws does not matter.
+<img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/2a69b934-0e67-402d-9d2e-85c75072cd90" width="580" height="666"/><br>
+After drilling holes into both the top and front panels, Screw in the top (the flat portion, without the disk) of the hydraulic first. Make sure to screw in the BOTTOM screw first.
 
+<img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/f1ff054e-796c-4309-871b-1139f1fb10ca" width="496" height="525"/><br>
+To determine where the center of the hydraulic disc will go on the front panel, measure 4 1/16 in from side edge of panel front panel, and 4 11/16 in from the top edge of the front panel. As long as the center of the hydraulic disc is correct, where you drill the 3 holes for support screws does not matterr.
