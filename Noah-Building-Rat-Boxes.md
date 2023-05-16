@@ -30,4 +30,8 @@ Drill two small holes 6 3/8” and 7 9/16” on the top panel. The depth of thes
 After drilling holes into both the top and front panels, Screw in the top (the flat portion, without the disk) of the hydraulic first. Make sure to screw in the BOTTOM screw first.
 
 <img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/f1ff054e-796c-4309-871b-1139f1fb10ca" width="496" height="525"/><br>
-To determine where the center of the hydraulic disc will go on the front panel, measure 4 1/16 in from side edge of panel front panel, and 4 11/16 in from the top edge of the front panel. As long as the center of the hydraulic disc is correct, where you drill the 3 holes for support screws does not matterr.
+To determine where the center of the hydraulic disc will go on the front panel, measure 4 1/16 in from side edge of panel front panel, and 4 11/16 in from the top edge of the front panel. As long as the center of the hydraulic disc is correct, where you drill the 3 holes for support screws does not matter.
+
+<img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/4863026a-d84c-4a0b-9d42-43cef1f97a4b" width="548" height="414"/><br>
+After screwing in screws, add washers (add type here) and hexnuts(link to hexnuts in component page) to both the front and top panels and tighten.
+
