@@ -20,3 +20,6 @@ After installing the hydraulics, shave off a bit of the side wall (get measureme
 <img src ="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/d1dae11f-4c62-4086-9e4d-b5d4ab659df9" width="409" height="545" /><br>
 Akil box building Hydraulic step 1. Attach disk to the shorter arm with flat screw. Screw it in.
 
+<img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/d7d38eb6-4a8e-4fd5-945c-a190962eea9d" width="409" height="545"/><br>
+Result of installing hydraulics step 1
+
