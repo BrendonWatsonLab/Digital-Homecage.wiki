@@ -29,15 +29,11 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
 
      If C:\Documents\Experiment01\Cohort01\Videos contains videos for each Behavioral Box/Digital Homecage in individual folders like so:</br>
 
-     ...Cohort01\<br>
+     BB01</br>
 
-          Videos\<br>
+     BB02</br>
 
-               BB01</br>
-
-               BB02</br>
-
-               BB03</br>
+     BB03</br>
 
      ```matlab
      GeneralOutputsPath = 'C:\Documents\Experiment01\Cohort01\Videos';
