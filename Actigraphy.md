@@ -12,7 +12,7 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
 1. Open Matlab. Navigate to ActigraphyRun.m
 
 2. Change FoundVideoFilesPath to the where FoundVideoFiles.mat should be saved.<br>
-     (More details about FoundVideoFiles.mat and the other variables and functions used in actigraphy below)
+     (More details about FoundVideoFiles.mat and the other variables and functions used in actigraphy can be found below)
      <details>
      <summary> Example: </summary>
      <br> If you want FoundVideoFiles.mat to be saved in C:\Documents\Experiment01\Cohort01:
