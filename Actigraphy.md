@@ -50,10 +50,13 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
      ```
 </detail>
 
+5. TODO: Doublecheck if there is hardcoded video folder location in BatchAnalyzeVideos.m<br>
 
+6. In the Command Window at the bottom of the screen, type in:<br>
 
-
-
+```matlab
+     ActigraphyRun
+```
 ***
 
 ### Summary of Actigraphy Steps:
