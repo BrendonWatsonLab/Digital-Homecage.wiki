@@ -84,7 +84,9 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
 
 ***
 
-### Summary of Actigraphy Steps:
+### Summary of Actigraphy Steps:<br>
+
+Note: Running ActigraphyRun.m will perform these steps without any other user input. The explanations below are documentation/troubleshooting.<br>
 
 
 <details>
