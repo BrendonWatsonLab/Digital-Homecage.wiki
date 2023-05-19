@@ -1,0 +1,1 @@
+Daily Check Data is data obtained from the daily checks of animals. This data includes weights and sucrose preference. 
