@@ -10,6 +10,11 @@
 </details>
 
 <details>
+<summary> Starting an Experiment </summary>
+</details>
+
+
+<details>
 <summary> How to do daily checks </summary>(https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/How-to-do-daily-checks) 
 
 * [For Mice (non-ephys)]()
