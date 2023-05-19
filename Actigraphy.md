@@ -11,6 +11,7 @@
 <img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/6b31a00d-4585-4456-9173-08b367309574" width="265" height="215"/><br>
 5. Sum Total Sum Changed Pixel Values by Hour of Day, Binned Hourly using Sum:<br>
 <img src="https://github.com/BrendonWatsonLab/Digital-Homecage/assets/83973317/274f6fb4-1f1b-49b8-8dd3-d7186c72bb54" width="252" height="214"/><br>
+...
 
 
 </details>
