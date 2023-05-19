@@ -10,7 +10,14 @@
 </details>
 
 <details>
-<summary> Starting an Experiment </summary>
+<summary> TODO: Starting an Experiment </summary>
+
+* [For Mice (non-ephys)]()
+
+* [For Mice (with ephys headstages)]()
+
+* [For Rats]()
+
 </details>
 
 
