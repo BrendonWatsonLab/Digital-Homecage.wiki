@@ -9,7 +9,7 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
 ### How to run Actigraphy:
 (as of 5.14.23)
 
-1. Open ActigraphyRun.m
+1. Open Matlab. Navigate to ActigraphyRun.m
 
 2. Change FoundVideoFilesPath to the where FoundVideoFiles.mat should be saved.<br>
      (More details about FoundVideoFiles.mat and the other variables and functions used in actigraphy below)
