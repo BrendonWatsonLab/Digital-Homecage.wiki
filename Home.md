@@ -29,7 +29,15 @@
 
 [- Actigraphy](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Actigraphy)
 
-[- Daily Check Data]()
+<details>
+<summary> Daily Check Data </summary>
+
+* [For Mice](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
+
+* [For Rats](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Noah-Building-Rat-Boxes)
+
+</details>
+
 
 [- Beambreak Data]()
 
