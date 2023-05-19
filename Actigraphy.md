@@ -80,7 +80,7 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
      ActigraphyRun
 ```
 
-7. Wait. Actigraphy should take approx 1hr to generate actigraphy for 4hrs of video. 
+7. Wait. It will take approx 1hr to generate actigraphy for 4hrs of video. 
 
 ***
 
