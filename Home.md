@@ -22,6 +22,16 @@
 
 * TO DO: NOAH Building Rat Boxes(https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Noah-Building-Rat-Boxes)
 
+
+***
+
+# Data Analysis
+
+[- Actigraphy](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Actigraphy)
+
+[- Daily Check Data]()
+https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Actigraphy)
+
 # Components 
 
 
@@ -72,8 +82,6 @@
 ***
 
 # Software
-
-[- Actigraphy](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Actigraphy)
 
 [- HandBrakeBatchBeast]()
 
