@@ -1,3 +1,13 @@
+<details>
+<summary> Actigraphy Generates: </summary>
+<br> 
+dsfas
+
+
+</details>
+
+
+
 The actigraphy code can be found [here](https://github.com/BrendonWatsonLab/Actigraphy). As of 5/14/2023, use the master branch.
 
 Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](https://github.com/BrendonWatsonLab/PhoWatsonCommonMatlab/tree/develop) to be downloaded as well.
@@ -20,7 +30,7 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
      ```matlab
      FoundVideoFilesPath = 'C:\Documents\Experiment01\Cohort01';
      ```
-</detail>
+</details>
 
 3. Change BBParenthPath such that it is the folder which contains all other BB folders.</br>
      <details>
@@ -38,7 +48,7 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
      ```matlab
      GeneralOutputsPath = 'C:\Documents\Experiment01\Cohort01\Videos';
      ```
-</detail>
+</details>
 
 4. Change GeneralOutputsPath to where the tables, plots, and merged_actigraphy folders should be saved.</br>
      <details>
@@ -48,7 +58,7 @@ Actigraphy requires Matlab and the [develop branch of PhoWatsonCommonMatlab](htt
      ```matlab
      GeneralOutputsPath = 'C:\Documents\Experiment01\Cohort01\Actigraphy Results';
      ```
-</detail>
+</details>
 
 5. TODO: Doublecheck if there is hardcoded video folder location in BatchAnalyzeVideos.m<br>
 
