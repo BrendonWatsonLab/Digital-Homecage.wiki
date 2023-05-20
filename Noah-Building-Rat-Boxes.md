@@ -1,5 +1,5 @@
 # How to Build a Digital Homecage
-     This page will provide step-by-step instructions on how to assemble a complete digital homecage. <br>
+This page will provide step-by-step instructions on how to assemble a complete digital homecage. <br>
 
 ## Outer Box Assembly
 ### Putting together PVC foam panels for outer shell
