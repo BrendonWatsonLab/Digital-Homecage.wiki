@@ -1,8 +1,20 @@
 # How to Build a Digital Homecage
+     This page will provide step-by-step instructions on how to assemble a complete digital homecage. <br>
 
 ## Outer Box Assembly
+### Putting together PVC foam panels for outer shell
+### Adding lid, screwing in hinges, adding hydraulics (all components should be linked to where we can purchase them, lmk if something isn't in the components section)
+### Drilling holes for wiring and air tubing on front panel
+
 ## Electronics
+### Soldering Electronics(or make this a diff sections?)
+### Attaching Electronics to the boxes
+
 ## Inner Cage Assembly
+### Cutting Holes into plastic cages for running wheel, food dispensers
+### Drilling holes in cage lid for airflow
+### Assembling Running Wheel
+
 ## JOSH IMAGE/INFO DUMP
 
 Suggested Sections: <br>
