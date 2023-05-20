@@ -3,7 +3,7 @@
 ## Outer Box Assembly
 ## Electronics
 ## Inner Cage Assembly
-
+## JOSH IMAGE/INFO DUMP
 
 Suggested Sections: <br>
 1a) Putting together PVC foam panels for outer shell.<br>
