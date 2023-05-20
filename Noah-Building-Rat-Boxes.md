@@ -1,4 +1,4 @@
-# How to Build a Digital Homecage
+
 This page will provide step-by-step instructions on how to assemble a complete digital homecage. <br>
 
 ## Part 1: Outer Box Assembly
