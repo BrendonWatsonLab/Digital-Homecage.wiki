@@ -87,7 +87,7 @@
 
 [- Port Beambreak Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Port-Beambreak-Assembly)
 
-[- Power Supply]()
+[- Power Supply](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Power-Supply)
 
 [- Running Wheel System (RUNSYS)](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Running-Wheel-System-(RUNSYS))
 
