@@ -33,18 +33,32 @@ CIO0: Empty
 
 Wiring that connects the basler camera to INTAN recording system. 
 
-1) On wire that connects the camera to the INTAN, cut of all but brown, white and green wire. Solder the tips of these wires.
+1) On the wire which connects the camera to the INTAN, find the end with the exposed wires. 
 
-2) Wire Meanings:
+     a) Using a wire stripper, remove ~6-12 in of the beige cover/shell to expose the metal mesh underneath. 
 
-     a) Brown wire (labelled as BB##a): Takes 5V from pulse generator to the camera for the start/stop signal each hour. Solder male ____ to the end of 
-     the wire to make connecting easier. This wire is Line 3 in PYLON software. 
+     b) The exposed metal mesh can be pulled back and cut away. Do this away from any electronics to avoid metal debris from causing shorts.
 
-     b) Green wire (labelled as BB##b ): Connects camera to an INTAN digitial in port. Gives INTAN the timestamps of each frame recorded by the camera. 
-     This wire is Line 4 in the PYLON software.
+     c) The exposed clear plastic can then be pulled back and cut away also. You should just have the different colored wires now.
 
-     c) White wire (labelled as BB##c): Connects the camera to a GROUND port on the INTAN. (Need to clarify this-> Pin 6 hardware. Functions as GND for 
-     direct-coupled GPIO)
+2) Keep the brown, white, and green wires. Cut off the other exposed wires. 
+
+3) Solder the tips of the brown, white, and green wires.
+
+Wire Color Key:
+
+a) Brown wire (can be labelled as the "a" wire; ex: BB##a): Takes 5V from pulse generator to the camera for the start/stop signal which segments videos down to the length of the pulse output by pulse generator.
+
+This wire is Line 3 in PYLON software.
+
+TODO: Solder male ____ to the end of 
+     the wire to make connecting easier.  
+
+b) Green wire (can be labelled as "b" wire; ex: BB##b ): Connects camera to an INTAN digitial in port. Gives INTAN the timestamps of each frame from the camera. 
+      
+This wire is Line 4 in the PYLON software.
+
+c) White wire (can be labelled as "c"; ex: BB##c): Connects the camera to a GROUND port on the INTAN. (Need to clarify this-> Pin 6 hardware. Functions as GND for direct-coupled GPIO)
 
 # PYLON SETTINGS:
 
