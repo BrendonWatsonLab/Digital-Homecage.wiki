@@ -95,6 +95,8 @@
 
 [- Water Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Water-Subsystem)
 
+[- Small Hand Broom for cleaning](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Small-Handbroom)
+
 ***
 
 [- Circuit Panel Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Circut-Panel-Assembly)
