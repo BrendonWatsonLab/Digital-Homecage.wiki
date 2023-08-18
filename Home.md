@@ -24,7 +24,7 @@
 <details>
 <summary> How to do daily checks </summary>(https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/How-to-do-daily-checks) 
 
-* [For Mice (non-ephys)]()
+* [For Mice (non-ephys)](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Daily-Check-Protocol%E2%80%90-Non%E2%80%90Ephys)
 
 * [For Mice (with ephys headstages)]()
 
