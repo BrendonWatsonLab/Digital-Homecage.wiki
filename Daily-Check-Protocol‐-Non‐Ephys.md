@@ -13,7 +13,7 @@ So, before we begin, we must do some computer work.
 6. The computer that you’re working on is BB-16. To access the other computers, there is a remote desktop connection page (which I will link to later). Access the box you’re checking through there and ensure the camera (Bandicam) and wheel (pho recording software) are recording correctly.
 7. Place a camera cover over the infrared camera as to not disturb HCS (home cage scan).
 8. Then check the volume of both sucrose and regular water and record it. Convention is that volumes are rounded to the nearest even decimal. 
-9. Select that you topped off both waters, [and if you needed a plunger to restart dispensing](https://docs.google.com/document/d/1c6g5dXS05xj_AS_7klSc_NI6iAa5kD9T/edit#heading=h.gjdgxs). Don’t worry about the swapping yet.
+9. Select that you topped off both waters, [and if you needed a plunger to restart dispensing](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Troubleshooting). Don’t worry about the swapping yet.
 10. The next section records the position of both water beam-breaks and food dispensers. Since we are not swapping, just record where the waters are. Sucrose is tagged with a strip of tape labeled “S”, and regular water is unlabeled. Fatty food is the lighter colored pellets, while regular are the darker brown pellets. (Position 1 is located as the system closest to the Lab Jack, and position 2 is located closer to the white diffuser.)
 11. Record the locations of food as well. We record this data to ensure that the locations match the [ground truth](https://docs.google.com/spreadsheets/d/1d2Q2SWyXC8YkIXSkUtREW4YswtOBTM2LY2J-RGXhf4Q/edit#gid=0). 
 12. Food position isn’t switched. 
