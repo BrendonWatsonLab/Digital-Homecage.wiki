@@ -12,7 +12,7 @@
 <details>
 <summary> TODO: Starting an Experiment </summary>
 
-* [For Mice (non-ephys)]()
+* [For Mice (non-ephys)](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/How-to-begin-non%E2%80%90ephys-boxes)
 
 * [For Mice (with ephys headstages)]()
 
