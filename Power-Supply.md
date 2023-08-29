@@ -16,4 +16,5 @@ How to Wire Power Supply and Power Cable
 - The wires will then need to be soldered to ensure connectivity.
 
 - These cords, as you will notice, are split into two separate wires. One side will be screwed into the V+ side of the power supply, while the other will be screwed into the V- side. Repeat this process with the other wire. 
+
 - These wires, once connected, will then be plugged into the Arduino adapter, and a second adapter to power the lights.
