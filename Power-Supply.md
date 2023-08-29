@@ -9,7 +9,7 @@ The purpose of this power supply is to, well, *power* the recording components o
 
 How to Wire Power Supply and Power Cable
 
-- To connect the power supply, you will need two [Tensility AWM style wires](https://www.datasheetarchive.com/datasheet?id=150c2fd9cc664c5fb5eef2a4a7fa8b939628f7&type=P&term=E339579), and expose the copper cords within using a wire stripper set to 24-26.
+- To connect the power supply, you will need two [Tensility AWM style cords](https://www.datasheetarchive.com/datasheet?id=150c2fd9cc664c5fb5eef2a4a7fa8b939628f7&type=P&term=E339579), and expose the copper wires within using a wire stripper set to 24-26.
 
 - You will then need to twist the wires so that they become very fine- this is to reduce/eliminate fraying. 
 
