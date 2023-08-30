@@ -97,6 +97,8 @@
 
 [- Small Hand Broom for cleaning](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Small-Handbroom)
 
+[- 3/2 Output Solenoids](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/_new)
+
 ***
 
 [- Circuit Panel Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Circut-Panel-Assembly)
