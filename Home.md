@@ -136,6 +136,7 @@
 
 ## Troubleshooting:
 [-All Four dispensers have failed](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/All-Four-dispensers-have-failed)
+* [-Arduino-Based diagnostic procedure](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino-Based-diagnostic-procedure)
 
 [-Pellet dispensers have failed]()
 
