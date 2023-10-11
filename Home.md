@@ -136,7 +136,10 @@
 
 ## Troubleshooting
 [-All Four dispensers have failed]()
+
 [-Pellet dispensers have failed]()
+
 [-BB_XX are not backing up to Overseer]()
+
 [-Regular/Sucrose Water not dispensing]()
 
