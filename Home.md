@@ -133,3 +133,10 @@
 [- Multidrives for Tetrodes]() 
 
 [- TO DO: WIRING SETUP FOR NICOLETTE'S EPHYS BOXES](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/TO-DO:-Nicolette-Ephys-Box-setup)
+
+## Troubleshooting
+[-All Four dispensers have failed]()
+[-Pellet dispensers have failed]()
+[-BB_XX are not backing up to Overseer]()
+[-Regular/Sucrose Water not dispensing]()
+
