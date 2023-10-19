@@ -65,6 +65,8 @@
 
 [- Barrel Jack Breakout - Female](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Barrel-Jack-Breakout---Female)
 
+[- Barrel Jack Breakout - Male](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Barrel-Jack-Breakout-Male)
+
 [- Beambreaks](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Beambreaks)
 
 [- Behavioral Box Hardware Info Master Diagram](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Behavioral-Box-Info-Master-Diagram)
