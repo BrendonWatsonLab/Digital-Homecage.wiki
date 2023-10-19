@@ -2,7 +2,7 @@
 ***
 # Buck Converter
 
-**Images in bag, top view, side view**
+
 ![Buck Converter - top view](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/142033140/f777af71-495b-49c6-91bf-7b7f2c1566c8)
 
 ![Buck Converter - side view](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/142033140/7652e7bb-72d9-43a7-ba5a-7cac8c99baef)
