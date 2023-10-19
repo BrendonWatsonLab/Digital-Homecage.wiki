@@ -12,6 +12,7 @@
 [Ordering Link](https://www.amazon.com/Valefod-Efficiency-Voltage-Regulator-Converter/dp/B076H3XHXP?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A3JJM7S8SDXVXM)
 
 ***Related Items***
+
 [Male Barrel Jack](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Barrel-Jack-Breakout-Male)
 
 [Female Barrel Jack](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Barrel-Jack-Breakout---Female)
