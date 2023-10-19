@@ -1,7 +1,10 @@
 # Barrel Jack Breakout - Female
 
-IMAGES NEED TO BE PUT IN
+![Barrel Jack Breakout - Female - Closeup](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/142033140/d6541c2e-51c1-4a4d-a092-5f40120c8ecb)
 
 **Female Barrel Jack to 2-Screw breakout connector**
 
 **Related Articles**
+[Male Barrel Jack]
+[Buck Converter]
+[Visible Light Relay Assembly]
