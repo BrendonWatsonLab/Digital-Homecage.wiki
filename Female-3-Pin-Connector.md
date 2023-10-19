@@ -1,6 +1,9 @@
-**IMAGES NEEDED&**
+
+![Part-Female3PinConnector](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/142033140/2340f526-705f-415a-b67a-9c81301974f4)
+
 
 Shortname: Female 3-Pin
+
 [Ordering Link](https://www.amazon.com/gp/product/B00NBSH4CA/ref=ox_sc_act_title_2?smid=AUHMCRWAL1KLI&psc=1)
 
 
