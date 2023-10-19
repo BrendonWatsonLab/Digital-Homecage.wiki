@@ -11,6 +11,13 @@
 
 [Ordering Link](https://www.amazon.com/Valefod-Efficiency-Voltage-Regulator-Converter/dp/B076H3XHXP?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A3JJM7S8SDXVXM)
 
+***Related Items***
+[Male Barrel Jack](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Barrel-Jack-Breakout-Male)
+
+[Female Barrel Jack](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Barrel-Jack-Breakout---Female)
+
+
+
 
 Modified from I.Cerda Thesis:
 The buck converter assembly Consists of a 4”-long 2-conductor cable connecting the Power Distribution Board’s 12 V and GND rails to the input terminal of a buck converter that steps down the voltage output to 9 V. A 28”-log wire then connects the buck converter’s output to the Motor Shield Assembly, supplying 9 V of power.
