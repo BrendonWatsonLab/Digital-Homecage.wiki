@@ -1,14 +1,9 @@
 **IMAGES NEEDED&**
 
 Shortname: Female 3-Pin
+[Ordering Link](https://www.amazon.com/gp/product/B00NBSH4CA/ref=ox_sc_act_title_2?smid=AUHMCRWAL1KLI&psc=1)
 
-Ordering Link: [https://www.amazon.com/gp/product/B00NBSH4CA/ref=ox_sc_act_title_2?smid=AUHMCRWAL1KLI&psc=1](http://link/)
 
-***
-
-### Subcomponents
-
-***
 
 ### Connectors
 
@@ -22,7 +17,7 @@ Ordering Link: [https://www.amazon.com/gp/product/B00NBSH4CA/ref=ox_sc_act_title
 ***
 
 ### Description
-A female connector that breaks out into three wires. Connects to Male 3-Pin Connector **Make Link**
+A female connector that breaks out into three wires. Connects to [Male 3-Pin Connector](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Male-3-pin-Connector) 
 
 Follows the following convention:
 
