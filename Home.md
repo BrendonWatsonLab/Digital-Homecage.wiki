@@ -89,6 +89,8 @@
 
 [-Male 3-pin Connector](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Male-3-pin-Connector)
 
+[-Motor](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Motor)
+
 [- Port Beambreak Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Port-Beambreak-Assembly)
 
 [- Power Supply](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Power-Supply)
