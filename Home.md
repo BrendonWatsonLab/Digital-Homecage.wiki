@@ -85,7 +85,9 @@
 
 [- IDC Parallel Cable](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/IDC-Parallel-Cable)
 
-[- Labjack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/_new)
+[- Labjack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/LabJack)
+
+[-Male 3-pin Connector](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Male-3-pin-Connector)
 
 [- Port Beambreak Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Port-Beambreak-Assembly)
 
