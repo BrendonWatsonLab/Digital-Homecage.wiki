@@ -7,7 +7,7 @@
 
 ## Description ##
 
-These cables connect from the [power source](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Power-Supply) to the [Arduino Mega] to power the food and water dispersal system.
+These cables connect from the [power source](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Power-Supply) to the [Arduino Mega](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Arduino) to power the food and water dispersal system.
 
 ***Related Articles*** 
 
