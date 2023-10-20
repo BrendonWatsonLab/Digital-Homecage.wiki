@@ -87,6 +87,8 @@
 
 [- Labjack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/LabJack)
 
+[-Leur-Lock Connectors](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Leur-Lock-Connectors)
+
 [-Male 3-pin Connector](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Male-3-pin-Connector)
 
 [-Motor](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Motor)
