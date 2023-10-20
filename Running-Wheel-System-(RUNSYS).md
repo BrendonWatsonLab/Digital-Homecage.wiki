@@ -41,7 +41,7 @@ Connections:
 Name: 5cc Syringe
 Shortname: 5cc
 
-Ordering Link: https://www.henryschein.com/us-en/Search.aspx?searchkeyWord=9004477
+[Ordering Link: 5cc Syringe](https://www.henryschein.com/us-en/Search.aspx?searchkeyWord=9004477)
 
 Subcomponents:
 
@@ -56,7 +56,7 @@ Notes:
 Name: Amber Fast-Trac
 Shortname: Fast-Trac
 
-Ordering Link: http://www.bio-serv.com/product/Mouse_Igloo.html
+[Ordering Link: Amber Fast-Trac](http://www.bio-serv.com/product/Mouse_Igloo.html)
 
 Part #: K3250
 
@@ -77,7 +77,7 @@ The original Running Wheel Shaft Diameter is:
 Name: Amber Igloo
 Shortname: Igloo
 
-Ordering Link: http://www.bio-serv.com/product/Mouse_Igloo.html
+[Ordering Link: Amber Igloo](http://www.bio-serv.com/product/Mouse_Igloo.html)
 
 Part #: K3328
 
@@ -98,7 +98,7 @@ The original Running Wheel Shaft Diameter is:
 Name: MA3 - Absolute Magnetic Shaft Encoder
 Shortname: MA3
 
-Ordering Link: https://www.usdigital.com/products/encoders/absolute/magnetic/MA3
+[Ordering Link: Absolute Shaft Encoder](https://www.usdigital.com/products/encoders/absolute/magnetic/MA3)
 
 Part #: MA3-A10-125-B
 
@@ -129,7 +129,7 @@ Notes:
 Name: 1/8 inch to 3/16 inch Stainless Steel Set Screw Shaft Coupler
 Shortname: Shaft Coupler
 
-Ordering Link: https://www.amazon.com/Stainless-Steel-Screw-Shaft-Coupler/dp/B012DV5EDQ
+[Ordering Link: Shaft Coupler](https://www.amazon.com/Stainless-Steel-Screw-Shaft-Coupler/dp/B012DV5EDQ)
 
 Subcomponents:
 
@@ -147,7 +147,7 @@ The original Running Wheel Shaft Diameter is:
 Name: Wooden Dowel Rod - 3/16" x 12"
 Shortname: Wooden Dowel Rod
 
-Ordering Link: https://www.amazon.com/Wooden-Dowel-Rods-16-12/dp/B00YZ0I60M/ref=sr_1_4?keywords=3%2F16%22+wooden+dowels&qid=1575992907&sr=8-4
+[Ordering Link: Wooden Dowel Rod](https://www.amazon.com/Wooden-Dowel-Rods-16-12/dp/B00YZ0I60M/ref=sr_1_4?keywords=3%2F16%22+wooden+dowels&qid=1575992907&sr=8-4)
 
 Subcomponents:
 
