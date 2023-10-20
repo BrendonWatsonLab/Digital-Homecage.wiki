@@ -16,3 +16,15 @@ How to Wire Power Supply and Power Cable
 - These cords, as you will notice, are split into two separate wires. One side will be screwed into the V+ side of the power supply, while the other will be screwed into the V- side. Repeat this process with the other wire. 
 
 - These wires, once connected, will then be plugged into the Arduino adapter, and a second adapter to power the lights.
+
+
+***Related Articles***
+
+[Male Barrel Jack connector](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Barrel-Jack-Breakout-Male)
+
+[Female Barrel Jack connector](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Barrel-Jack-Breakout---Female)
+
+[Buck Converter](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Buck-Converter)
+
+[White Barrel Jack Conductor cable](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/White-Barrel-Jack-2%E2%80%90Conductor-cable)
+
