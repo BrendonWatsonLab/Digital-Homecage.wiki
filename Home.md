@@ -150,9 +150,9 @@
 [-All Four dispensers have failed](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/All-Four-dispensers-have-failed)
 * [-Arduino-Based diagnostic procedure](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino-Based-diagnostic-procedure)
 
-[-Pellet dispensers have failed]()
+[-Pellet dispensers have failed](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Pellet-dispensers-have-failed)
 
-[-BB_XX are not backing up to Overseer]()
+[-BB_XX are not backing up to Overseer](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/BB_XX-are-not-backing-up-to-Overseer)
 
-[-Regular/Sucrose Water not dispensing]()
+[-Regular/Sucrose Water not dispensing](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Regular/Sucrose-Water-not-dispensing)
 
