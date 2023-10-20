@@ -9,11 +9,9 @@ The purpose of this power supply is to, well, *power* the recording components o
 
 How to Wire Power Supply and Power Cable
 
-- To connect the power supply, you will need two [Tensility AWM style cords](https://www.datasheetarchive.com/datasheet?id=150c2fd9cc664c5fb5eef2a4a7fa8b939628f7&type=P&term=E339579), and expose the copper wires within using a wire stripper set to 24-26.
+- To connect the power supply, you will need the [White Barrel Jack Conductor cable](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/White-Barrel-Jack-2%E2%80%90Conductor-cable), and expose the wires within using a wire stripper set to 24-26.
 
-- You will then need to twist the wires so that they become very fine- this is to reduce/eliminate fraying. 
-
-- The wires will then need to be soldered to ensure connectivity.
+- You will then need to twist the wires so that they become very fine- this is to reduce/eliminate fraying if they fray from stripping.
 
 - These cords, as you will notice, are split into two separate wires. One side will be screwed into the V+ side of the power supply, while the other will be screwed into the V- side. Repeat this process with the other wire. 
 
