@@ -2,7 +2,7 @@
 
 IDC Cable - MPL36K/MC37G/MPL36K
 
-Ordering link (through Digikey): [https://www.digikey.com/product-detail/en/3m/M3WWK-3636J/M3WWK-3636J-ND/6601](https://www.digikey.com/en/products/detail/3m/M3WWK-3636J/6601)
+ [Ordering link](https://www.digikey.com/en/products/detail/3m/M3WWK-3636J/6601)
 
 ### Step-by-step Guide
 
