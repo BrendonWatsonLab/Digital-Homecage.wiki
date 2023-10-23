@@ -10,4 +10,4 @@
 
 [Buck Converter](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Buck-Converter)
 
-[Visible Light Relay Assembly]
+[Visible Light Relay Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Visible-LED-Acrylic-Housing)
