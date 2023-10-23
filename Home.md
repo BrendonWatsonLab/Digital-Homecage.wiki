@@ -75,6 +75,8 @@
 
 [- Camera](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Camera)
 
+[- Circuit Panel Assembly](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Circuit-Panel-Assembly)
+
 [- Clear Mouse Cage](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Clear-Mouse-Cage)
 
 [- Combined Food Assembly 3-d Printed Scaffold](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Combined-Food-Assembly-3-d-Printed-Scaffold)
