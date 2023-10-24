@@ -99,6 +99,8 @@
 
 [- Power Supply](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Power-Supply)
 
+[-Red Solderable Breadboard Mini](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Red-Solderable-Breadboard-Mini)
+
 [- Running Wheel System (RUNSYS)](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Running-Wheel-System-(RUNSYS))
 
 [-Tygon Tubing](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Tygon-Tubing)
