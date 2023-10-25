@@ -133,6 +133,16 @@
 [- StreamPix Setup](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Setting-up-Streampix)
 
 # Systems
+[3D-Printed Dispenser Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/3D--Printed-Dispenser-Subsystem)
+
+[Arduino Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino-Subsystem)
+
+[Motorshield Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Motorshield-Subsystem)
+
+[Software Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Software-Subsystem)
+
+[Water Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Water-Subsystem)
+
 
 
 
