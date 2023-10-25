@@ -132,6 +132,8 @@
 
 [- StreamPix Setup](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Setting-up-Streampix)
 
+# Systems
+
 
 
 # Designs
@@ -150,7 +152,7 @@
 
 [- TO DO: WIRING SETUP FOR NICOLETTE'S EPHYS BOXES](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/TO-DO:-Nicolette-Ephys-Box-setup)
 
-## Troubleshooting:
+# Troubleshooting
 [-All Four dispensers have failed](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/All-Four-dispensers-have-failed)
 * [-Arduino-Based diagnostic procedure](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino-Based-diagnostic-procedure)
 
