@@ -13,6 +13,7 @@ Description:
 The water system of the behavioral box. Dispenses water from a syringe through a series of tubes, gated by an arduino-controlled solenoid. After the solenoid, the water runs down a shorter tube and out of a blunted needle in the mouse's cage.
 
 Notes:
+For the blunted needle, it should be 20g. Sshorten with shears to ~20mm(maybe shorter) then file down with sandpaper/Dremel so it is smooth)
 
 # Water System Assembly
 
