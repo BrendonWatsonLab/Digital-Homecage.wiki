@@ -6,4 +6,4 @@ This device acts as an extension of the Arduino, acting to extend its capabiliti
 
 [Ordering Link](https://www.adafruit.com/product/1438)
 
-There are no subcomponents for this device beyond normal set up that is accessible through [here](https://umhealth.sharepoint.com/sites/Procedures/Motorshield%20Assembly/Motorshield%20Assembly.html).
+There are no subcomponents for this device beyond normal set up that is accessible through [here](https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-headers).
