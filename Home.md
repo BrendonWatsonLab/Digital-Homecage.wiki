@@ -131,6 +131,7 @@
 [- HomeCageScan](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/HomeCageScan)
 
 [- StreamPix Setup](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Setting-up-Streampix)
+*** 
 
 # Systems
 [3D-Printed Dispenser Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/3D--Printed-Dispenser-Subsystem)
@@ -142,6 +143,16 @@
 [Software Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Software-Subsystem)
 
 [Water Subsystem](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Water-Subsystem)
+
+***
+# Procedures
+
+[- Running Wheel Beambreak](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Running-Wheel-Beambreak)
+
+[- Motorshield Custom Bottom Board](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Motorshield-Custom-Bottom-Board)
+
+[- Data Collection Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Data-Collection-Assembly)
+
 
 
 
