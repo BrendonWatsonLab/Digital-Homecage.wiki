@@ -102,7 +102,7 @@ Shortname: MA3
 
 Part #: MA3-A10-125-B
 
-Subcomponents: MIC3_ 3-Pin Micro Connector Unterminated, Shielded Cable
+Subcomponents: [MIC3_ 3-Pin Micro Connector Unterminated, Shielded Cable](https://www.usdigital.com/products/accessories/cables/3-pin/ca-mic3-sh-nc/?q=CA-MIC3-SH-NC-0)
 
 
 
