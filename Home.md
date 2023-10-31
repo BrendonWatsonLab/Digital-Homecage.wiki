@@ -95,6 +95,8 @@
 
 [-Motor](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Motor)
 
+[-Motorshield Custom Bottom Board](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Motorshield-Custom-Bottom-Board)
+
 [- Port Beambreak Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Port-Beambreak-Assembly)
 
 [- Power Supply](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Power-Supply)
