@@ -21,7 +21,10 @@ To break the Stripboard:
 ![image](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/142033140/32c1ae81-97d6-4ba8-a1b1-de4188c0d5b0)
 
 4. Repeat this process for the entire Stripboard, obtaining a total of 6 Custom Bottom Boards from a single Stripbard.
+![image](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/142033140/2f838cc0-b3e4-43dd-a58b-4a55df184330)
+
 
 5. This next step requires safety goggles for you and anyone near you. Parts will fly off rapidly once cut!
 
 6. Cut off the ends of the board as shown below, making sure to hold the board as you cut to ensure that the board itself doesn't fracture beyond the cut. Cut off the end with <b> no letter labels <b>, as this is usually easier. 
+![image](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/142033140/7ca57920-f836-4112-9155-a944546cbf24)
