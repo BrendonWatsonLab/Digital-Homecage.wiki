@@ -75,6 +75,8 @@
 
 [- Camera](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Camera)
 
+[-CB15 Terminal](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/CB15-Terminal)
+
 [- Circuit Panel Assembly](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/Circuit-Panel-Assembly)
 
 [- Clear Mouse Cage](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Clear-Mouse-Cage)
