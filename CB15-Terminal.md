@@ -1,6 +1,6 @@
 ##CB15 Terminal##
 
-This terminal is meant to connect to the [LabJack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/LabJack) via the DB15 connector, located on the top of the [LabJack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/LabJack) (image below), and connects the [Arduino](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino) to the [LabJack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/LabJack) via the [IDC Parallel Cable](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/IDC-Parallel-Cable)
+This terminal is meant to connect to the [LabJack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/LabJack) via the DB15 connector, located on the top of the [LabJack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/LabJack) (image below). It connects the [Arduino](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Arduino) to the [LabJack](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/LabJack) via the [IDC Parallel Cable](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/IDC-Parallel-Cable).
 
 
 ![IMG_6253](https://github.com/BrendonWatsonLab/Digital-Homecage/assets/142033140/1e1f6bce-86b6-4094-ba9a-55e04fdf8fb1)
