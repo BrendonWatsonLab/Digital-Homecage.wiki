@@ -7,6 +7,8 @@
 
 * [For Rats](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Noah-Building-Rat-Boxes)
 
+* [Terminology and Nomenclature](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Terminology-and-Nomenclature)
+
 </details>
 
 <details>
