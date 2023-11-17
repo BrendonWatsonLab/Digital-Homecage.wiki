@@ -1,4 +1,4 @@
-## RShiny Server##
+## RShiny Server ##
 
 
 The purpose of this server is to allow for global monitoring and access to all behavioral box computers’ data. This data has been compiled and processed by Simeone to visualize the data that the LabJacks collect. 
