@@ -12,6 +12,23 @@ Upon loading the program, this text will display:
 Version #
 Pho Hale 2021
 
-CURRENT CONFIGURATION:
+CURRENT CONFIGURATION:==============================================
 Computer Hostname: Watson-BB-XX 
 
+Experiment Name: Exp_XX
+Cohort Name: cohort_xx
+Animal Name: Amimal_xx
+
+Filesystem:
+ Output Directory: C:/Common/data/experiment_xx/cohort_xx/animal_xx/
+ Historical data loading is enables and the output directory is C:/Common/data/experiment_xx/cohort_xx/animal_xx
+Webserver is enabled. It can be accessed via a web browser at URL http://xx.x.x.x:xxxx
+==================================================== END CURRENT CONFIGURATION
+
+(^ The above section just out lines where the files that will be retrieved by the program will be stored, as well as any backup locations- these can all be changed by editing)
+
+Scanning for attached Labjacks...
+Found 1 device connections
+Successfully read json data from C:/Common/config/phoBehavioralBoxLabjackController-LogicalChannelSetupConfig.json! Attempting to parse as a LoadedLogicalChannelsSetupConfiguration object...
+Successfully loaded C:/Common/config/phoBehavioralBoxLabjackController-LogicalChannelSetupConfig.json as JSON and updated this->loadedChannelSetupConfig!
+Sucessfully loading config from C:/Common/config/phoBehavioralBoxLabjackController-LogicalChannelSetupConfig.json!
