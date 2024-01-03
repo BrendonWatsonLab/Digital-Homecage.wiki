@@ -44,14 +44,25 @@ Disabling stream for handle: 2
     Setting AIN_ALL_RANGE to 0.000000
     Setting AIN_ALL_NEGATIVE_CH to LJM_GND
 
+(The above code sets the some of the data stream's channels to constant variables:
+-Such as the STREAM_TRIGGER_INDEX (to be disabled), 
+-STREAM_RESOLUTION_INDEX (disabled to ensure that we only used the sync between the Labjack and computer to change the lux of our light system), 
+-STREAM_RESOLUTION_INDEX (ensures that the resolution, or how many times the software interprets data from the LabJack is set to zero before being configured later)
+-STREAM_SETTLING_US (the time it takes for a stream of data to reset before recording again)
+-AIN_ALL_RANGE (the range for analog inputs to be set to zero for the running wheel)
+-AIN_ALL_NEGATIVE_CH (setting all negative channels to have the same signal as the ground channel)
+
+
 Scan Stream started!
          New file paths:
-         Digital Inputs: C:/Common/data/experiment_06/cohort_01/animal_05/out_file_s470020353_1704258004328.csv
-         Analog Inputs: C:/Common/data/experiment_06/cohort_01/animal_05/out_file_analog_s470020353_1704258004328.csv
+         Digital Inputs: C:/Common/data/experiment_xx/cohort_xx/animal_xx/out_file_s470020353_1704258004328.csv
+         Analog Inputs: C:/Common/data/experiment_06/cohort_01/animal_05/out_file_analog_sxxxxxxxxx_Unix time in ms.csv
 >> Labjack [470020353] :
          LABJACK TIME: Wed Jan  3 05:00:04 2024
          COMPUTER TIME: Wed Jan  3 05:00:04 2024
          Computer time is already synced with Labjack time!
+
+(The code for this section is located in the phoLabjackClockSync.c file on Github)
 Commands:
          Press [p] at any time to print the most recently read values for all labjacks.
          Press [f] at any time to show the current output file directory.
