@@ -183,7 +183,9 @@
 
 [- Multidrives for Tetrodes]() 
 
-[ - Tetrode Making](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/tetrode-making)
+[ - Tetrode Making](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Tetrode-Making)
+
+[ - Implant Wiring](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Implant-Wiring)
 
 [- TO DO: WIRING SETUP FOR NICOLETTE'S EPHYS BOXES](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/TO-DO:-Nicolette-Ephys-Box-setup)
 
