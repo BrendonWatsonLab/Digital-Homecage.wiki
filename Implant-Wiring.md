@@ -31,5 +31,11 @@ is split
   - Apply and cure a small layer of Diafil (UV cure composite) to the circumference around the edge of the EIB and inside edge of the implant
   - Once that is cured and the EIB/headcap assembly is stable, carefully trim the protruding tetrode ends close to the base
   - Apply and cure a small layer of Diafil to each pin connection, making sure that the composite isn’t too thick and won’t inhibit the the Hirose Low Profile Headstage from connecting with the EIB
-  - Once the last layer of Diafil is cured, trim any remaining protruding tetrode ends, and your implant is done
+  - Once the last layer of Diafil is cured, trim any remaining protruding tetrode ends
 - Double check that the headstage connects with the assembled headcap
+## 4. Finishing the implant
+- Extruding tetrode bundles must be glued to keep rigid
+  - Use a small amount of acetone or saliva (lick your finger) to bundle the extruding tetrode ends together carefully
+  - Drip a small amount of [Krazy Glue](https://www.staples.com/krazy-glue-all-purpose-glue-0-07-oz-kg58548r/product_299867?cid=PS:GS:SBD:PMAX:OS&gad_source=1&gclid=Cj0KCQiA5rGuBhCnARIsAN11vgQbiGLzwf2mpxEKBdNddSTcPSNSH3Zq2oZshmLfQNh62nunViJk-VYaAvw5EALw_wcB) from the top of the tetrode, letting it drip down the tetrode, drying as it goes
+  - If bubbles or clumps appear to form, use a small toothpick or piece of wire to break them and let the glue continue dripping
+- Cut dried tetrode bundles to appropriate length for the region you're recording
