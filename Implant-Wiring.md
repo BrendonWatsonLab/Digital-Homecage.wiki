@@ -1,6 +1,6 @@
 # Implant Wiring
 ***
-Using 15 tetrodes, 4 accessory wires, 1 EIB board, and 1 head cap, you can wire a full implant
+Using 15 tetrodes, 4 accessory wires, 1 [64 channel EIB board](https://open-ephys.org/drive-implant/64-channel-eib-lyfw2), and 1 head cap, you can wire a full implant
 ## 1. Start by soldering the 4 accessory wires to the EIB
 - How to make an accessory wire
   - Cut 4 cm of Phoenix red wire (31 AWG)
