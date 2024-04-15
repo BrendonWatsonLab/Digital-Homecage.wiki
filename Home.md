@@ -187,6 +187,8 @@
 
 [ - Implant Wiring](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Implant-Wiring)
 
+[ - Intan RHD-USB Board Wiring](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Intan-RHD-USB-Board-Wiring)
+
 [- TO DO: WIRING SETUP FOR NICOLETTE'S EPHYS BOXES](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/TO-DO:-Nicolette-Ephys-Box-setup)
 
 # Troubleshooting
