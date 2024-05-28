@@ -101,6 +101,8 @@
 
 [-Motorshield Custom Bottom Board](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Motorshield-Custom-Bottom-Board)
 
+[- Photo Interrupter Board](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Photo-Interrupter-Board)
+
 [- Port Beambreak Assembly](https://github.com/BrendonWatsonLab/Digital-Homecage-Wiki/wiki/Port-Beambreak-Assembly)
 
 [- Power Supply](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Power-Supply)
