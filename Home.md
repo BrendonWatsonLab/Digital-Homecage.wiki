@@ -56,6 +56,8 @@
 # Box Encasement 
 
 # Power System
+[- Light Power](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Light_Power)
+[- Arduino & Motorshield](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Arduino_&_Motorshield)
 
 # Nourishment System
 
