@@ -21,6 +21,6 @@ Infrared light is powered directly from the [12V Power Supply](https://github.co
 
 Visible light is more complicated. Firstly, our visible light strip is cut to contain ~6 diodes. These diodes are then connected to our light dimmer through their V+/V- OUT ports. This dimmer acts to control the brightness of our diodes when active, keeping the box at approximately 40 lux. 
 
-The dimmer is further controlled to ensure adequate timing of visible light. The dimmer is connected to the power relay through the V+ IN port, while the V- port is connected to the solderable breadboard's GND rail. 
+The dimmer is further controlled to ensure adequate timing of visible light. The dimmer is connected to the power relay through the V+ IN port, while the V- IN port is connected to the solderable breadboard's GND rail. 
 
 The V+ IN connection between the power relay and the light dimmer serves the purpose of controlling when the visible lights are on. The NO port of the power relay stands for "Normally Open", meaning that the circuit running through this component is open when power is not supplied, turning off the light. When power is supplied through the LabJack, the circuit closes, and the light turns on. This relay system is in part powered through the COM (Common) port, which receives power from the 12V rail on the solderable breadboard.  
