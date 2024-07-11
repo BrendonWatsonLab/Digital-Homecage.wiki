@@ -4,7 +4,7 @@ The power supply for the all mice/rat boxes.
 
 [Purchasing link](https://www.mouser.com/ProductDetail/MEAN-WELL/EDR-75-12?qs=SRYZG9HaIQ0BA9HkWB1QCg%3D%3D&gclid=CjwKCAjwrranBhAEEiwAzbhNtTOUFnVChVewnhd-ZTXas0npwj2sJzGJwu2BASYYl2RzLX598UlCtBoCZZ4QAvD_BwE)
 
-The purpose of this power supply is to, well, *power* the recording components of the boxes, specifically the Arduino/Motorshield, solenoids, and all lights- visible and IR.
+The purpose of this power supply is to power the recording components of the boxes, specifically the Arduino/Motorshield, solenoids, and all lights- visible and IR.
 ***
 
 How to Wire Power Supply and Power Cable
