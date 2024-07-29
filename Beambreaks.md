@@ -16,7 +16,7 @@ To chronically track food and water consumption and preference, nose-pokes must 
 <summary> Assembly Instructions:</summary>
 <br>
 
-1) Get 3x Male, 3-pin connectors.
+1) Get 3x Female, 3-pin connectors.
 <img src="https://user-images.githubusercontent.com/83973317/206590517-519d6efe-e8ad-40e8-8446-f15c29ec9323.jpg" width="250" height="250" />
 
 2) Remove the WHITE wire from one of the 3-pin connectors (you can just pull it out).
