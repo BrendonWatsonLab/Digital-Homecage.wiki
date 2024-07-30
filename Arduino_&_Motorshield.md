@@ -6,7 +6,7 @@ ARDUINO & MOTORSHIELD
 
 [Buck Converter](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Buck-Converter)
 
-[Custom Bottom Board]()
+[Custom Bottom Board](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Motorshield-Custom-Bottom-Board)
 
 [Motorshield](https://www.adafruit.com/product/1438)
 
@@ -24,7 +24,20 @@ The motors are powered via another connection. 12V from the Solderable Breadboar
 
 #### BeamBreak Connections
 
-To ensure that all BeamBreaks are powered and relay signals appropriately, a [board]() is connected to the bottom of the Motorshield that allows relay of 5V from the Arduino to all food and water BeamBreaks. Similarly, this connection also allows signal relay to proceed appropriately. 
+To ensure that all BeamBreaks are powered and relay signals appropriately, a [board](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Motorshield-Custom-Bottom-Board) is connected to the bottom of the Motorshield that allows relay of 5V from the Arduino to all food and water BeamBreaks. Similarly, this connection also allows signal relay to proceed appropriately. 
 
-BeamBreak Connections are 
+BeamBreak Connections are arranged as such: 
+| Motorshield Port    | BeamBreak Designation |
+|---------------------|-----------------------|
+| 3                   | Water 1               |
+| 5                   | Food 1                |
+| 6                   | Water 2               |
+| 7                   | Food 2                |
+| 8                   | Solenoid 1            |
+| 11                  | Solenoid 2            |
+| Gnd                 | Ground                |
+| 5V                  | Power                 |
+
+And the digital output locations are mirrored across the Arduino. 
+
 
