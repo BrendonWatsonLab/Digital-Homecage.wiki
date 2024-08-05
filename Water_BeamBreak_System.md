@@ -1,19 +1,17 @@
 ### Components
-Arduino
+[Arduino Mega 2560](https://store-usa.arduino.cc/products/arduino-mega-2560-rev3?selectedStore=us)
 
-Female Connector Cable
+[Female/Male Connector Cable](https://www.amazon.com/BTF-LIGHTING-Connectors-WS2812B-WS2811-WS2812/dp/B01DC0KIT2)
 
-IR Beam Break
+[IR Beam Break](https://www.digikey.com/en/products/detail/sharp-socle-technology/GP1A57HRJ00F/718287)
 
-Male Connector Cable
+[Motor shield](https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-headers)
 
-Motor shield
+[Photoresistor Board](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Photo-Interrupter-Board)
 
-Photoresistor Board
+[Red Solderable Breadboard](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Red-Solderable-Breadboard-Mini)
 
-Red Solderable Breadboard
-
-Solenoid 
+[Solenoid](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/3-2-Solenoids)
 
 
 ### Assembly
