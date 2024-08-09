@@ -69,7 +69,7 @@
 
 # Movement System
 
-[- Mouse Running Wheel](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Mouse_Running_Wheel)
+[- Running Wheel System](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Running-Wheel-System-(RUNSYS))
 
 
 # Recording System
