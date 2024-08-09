@@ -7,7 +7,6 @@
 
 [Motor shield](https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/install-headers)
 
-[Photoresistor Board](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Photo-Interrupter-Board)
 
 [Stepper Motor](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Motor)
 
