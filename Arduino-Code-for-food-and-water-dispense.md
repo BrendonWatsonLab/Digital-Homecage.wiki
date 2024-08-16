@@ -11,10 +11,13 @@ This [file](https://github.com/BrendonWatsonLab/Food_hopper_pho/blob/master/Comm
  
 
 ### Diagnostics.h
-This file encodes the various functions that allow lab members to examine the function of the motors and solenoids. Functions include the ability to:
+This [file](https://github.com/BrendonWatsonLab/Food_hopper_pho/blob/master/Diagnostics.h) encodes the various functions that allow lab members to examine the function of the motors and solenoids. Functions include the ability to:
 
 - Store data received from USB as a diagnostic value
 - Use said value to either command rotation of each food motor individually, using different methods to unjam motors, or command solenoids to remain open for long periods to see if the solenoid is receiving signal. 
 - At the end of diagnostic testing, print the state of the water and food beam break sensors.
 
-### 
+### Food_Dispenser.h
+This file encodes the function of the stepper motors, outlining the parameters necessary for their function. Some parts of this code include the ability to:
+- 
+
