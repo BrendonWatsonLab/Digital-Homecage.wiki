@@ -60,7 +60,7 @@ This wire is Line 4 in the PYLON software.
 
 c) White wire (can be labelled as "c"; ex: BB##c): Connects the camera to a GROUND port on the INTAN. (Need to clarify this-> Pin 6 hardware. Functions as GND for direct-coupled GPIO)
 
-# PYLON SETTINGS:
+# PYLON SETTINGS (DO THIS FIRST, BEFORE INSTALLING STREAMPIX):
 
 Cameras must be properly set up with Basler Pylon before they can be used with streampix.
 
