@@ -83,7 +83,10 @@ Shutter Mode: Global
 Exposure Auto: Off
 Exposure Mode: Timed
 Exposure Time: 5000.0us (This changes the sensor exposure, but you will have to also play with the lens exposure so that it looks "right" with the box lid close. Err on the side of too bright, vs. not bright enough. The lens exposure is hard to standardize across all the boxes.) 
-Sensor Read: Normal
+Sensor Readout Mode: Normal
+Enable Acquisition: Check this Box/Select this box
+Acquisition Frame Rate: 30 (it will change to slightly above 30)
+
 
 Image format Control: While Binning Horizontal Mode and Binning Vertical Mode are set to "Average" Change the Binning Horizontal values to 2. This should change the resolution (width and height in image format control) to 640x512
 
