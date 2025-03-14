@@ -64,8 +64,8 @@ c) White wire (can be labelled as "c"; ex: BB##c): Connects the camera to a GROU
 
 Cameras must be properly set up with Basler Pylon before they can be used with streampix.
 
-1) Follow steps 1 and 2 in the ["1) DOWNLOAD BASLER PYLON FIRST:"](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Setting-up-Streampix) section to install the correct version of streampix.
-https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Setting-up-Streampix
+1) Follow steps 1 and 2 in the ["1) DOWNLOAD BASLER PYLON FIRST:"](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Setting-up-Streampix) found in the "Setting up Streampix" section of the wiki to install the correct version of streampix.
+
 
 NOTE: PYLON is extremely annoying with regards to how it handles mouse scroll wheel inputs. You could change settings without even noticing while scrolling down a page. DO NOT USE SCROLL WHEEL WHILE CHANGING PYLON SETTINGS.
 
