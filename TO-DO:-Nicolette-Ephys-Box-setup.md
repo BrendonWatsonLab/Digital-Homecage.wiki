@@ -80,7 +80,7 @@ Camera Settings to change (only change the settings mentioned here, and change t
 
 NOTE: You will have to manually change these setting for each camera. Complete all the steps below for one camera, then move to the next one. 
 
-### 1) Image format Control: 
+### 1) Image format Control Tab in pylon: 
 Binning Horizontal Mode: Average<br/>
 Binning Horizontal: 2<br/>
 Binning Vertical Mode: Average<br/>
@@ -97,13 +97,13 @@ Sensor Readout Mode: Normal<br/>
 Enable Acquisition: Check this Box/Select this box<br/>
 Acquisition Frame Rate: 30 (it will change to slightly above 30)
 
-### 3) Digital I/O control:
+### 3) Digital I/O control Tab in pylon:
 Line selector: Line 4<br/>
 Line mode: Output<br/>
 Line Source: Exposure Active<br/>
 Line Inverter: Box is CHECKED<br/>
 
-### 4) User Set Control: Allows you to save these settings, as well as control the default settings that the camera loads when it's unplugged/re-plugged.
+### 4) User Set Control Tab in pylon: Allows you to save these settings, as well as control the default settings that the camera loads when it's unplugged/re-plugged.
 To save the changes I made above to User Set 1 FOR THIS CAMERA ONLY.
 1) User Set Selector: User Set 1<br/>
 2) User Set Default: User Set 1<br/>
