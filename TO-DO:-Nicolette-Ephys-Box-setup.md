@@ -75,11 +75,14 @@ After you change the settings you want, you can enable Continuous Shooting to se
 
 Overview: We'll change the camera settings below, but that will only change the settings currently. If the camera is unplugged or the camera PC power is unplugged, it will reset to factory default settings. So after changing settings to what you want, we will then save the settings in a User Set (a configuration containing the settings we want) and then select this new User Set as the default User Set, so that this new user set is loaded by default if the camera is turned off/on or becomes unplugged.
 
-Camera Settings to change (only change the settings mentioned here, and change them to the values mentioned here. Some settings wont be changed at all):
+Camera Settings to change (only change the settings mentioned here, and change them to the values mentioned here. Some settings wont be changed at all. Also, some versions of pylon have settings moved to other tabs :():
 
 1) Acquistion Control Tab in pylon:
 Shutter Mode: Global
 Exposure Auto: Off
+Exposure Mode: Timed
+Exposure Time: 5000.0 (This changes the sensor exposure, but you will have to also play with the lens exposure so that it looks "right" with the box lid close. Err on the side of too bright, vs. not bright enough. The lens exposure is hard to standardize across all the boxes.) 
+Sensor
 
 Image format Control: While Binning Horizontal Mode and Binning Vertical Mode are set to "Average" Change the Binning Horizontal values to 2. This should change the resolution (width and height in image format control) to 640x512
 
