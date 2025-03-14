@@ -82,6 +82,7 @@ NOTE: You will have to manually change these setting for each camera. Complete a
 
 ### 1) Image format Control: 
 Binning Horizontal Mode: Average
+
 Binning Horizontal: 2
 Binning Vertical Mode: Average
 Binning Vertical: 2
