@@ -78,6 +78,8 @@ Overview: We'll change the camera settings below, but that will only change the 
 
 Camera Settings to change (only change the settings mentioned here, and change them to the values mentioned here. Some settings wont be changed at all. Also, some versions of pylon have settings moved to other tabs :():
 
+NOTE: You will have to manually change these setting for each camera. Complete all the steps below for one camera, then move to the next one. 
+
 1) Acquistion Control Tab in pylon:
 Shutter Mode: Global
 Exposure Auto: Off
