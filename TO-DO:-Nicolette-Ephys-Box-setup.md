@@ -88,7 +88,7 @@ Binning Vertical: 2<br/>
 This will should change the resolution (width and height in image format control) to 640x512
 If you can't change the binning modes, make sure you DON'T have Continuous Shot active.
 
-2) Acquistion Control Tab in pylon:
+### 2) Acquistion Control Tab in pylon:
 Shutter Mode: Global<br/>
 Exposure Auto: Off<br/>
 Exposure Mode: Timed<br/>
@@ -97,18 +97,18 @@ Sensor Readout Mode: Normal<br/>
 Enable Acquisition: Check this Box/Select this box<br/>
 Acquisition Frame Rate: 30 (it will change to slightly above 30)
 
-3) Digital I/O control:
-Line selector: Line 4
-Line mode: Output
-Line Source: Exposure Active
-Line Inverter: Box is CHECKED
+### 3) Digital I/O control:
+Line selector: Line 4<br/>
+Line mode: Output<br/>
+Line Source: Exposure Active<br/>
+Line Inverter: Box is CHECKED<br/>
 
-4) User Set Control: Allows you to save these settings, as well as control the default settings that the camera loads when it's unplugged/re-plugged.
+### 4) User Set Control: Allows you to save these settings, as well as control the default settings that the camera loads when it's unplugged/re-plugged.
 To save the changes I made above to User Set 1 FOR THIS CAMERA ONLY.
-1) User Set Selector: User Set 1
-2) User Set Default: User Set 1
-3) User Set Save: Execute
-4) User Set Load: Execute
+1) User Set Selector: User Set 1<br/>
+2) User Set Default: User Set 1<br/>
+3) User Set Save: Execute<br/>
+4) User Set Load: Execute<br/>
 
 # To activate Streampix:
 
