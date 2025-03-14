@@ -85,7 +85,7 @@ Binning Horizontal Mode: Average<br/>
 Binning Horizontal: 2<br/>
 Binning Vertical Mode: Average<br/>
 Binning Vertical: 2<br/>
-This will should change the resolution (width and height in image format control) to 640x512. If the resolution is not at 640x512, grab the sliders and drag them all the way to the right.
+This will should change the resolution (width and height in image format control) to 640x512. If the resolution is not at 640x512, grab the width and height sliders and drag them all the way to the right.
 If you can't change the binning modes, make sure you DON'T have Continuous Shot active.
 
 ### 2) Acquistion Control Tab in pylon:
