@@ -74,6 +74,13 @@ Toggle Open means the camera is active/on in basler pylon. Continuously Shooting
 To change camera settings. Toggle the camera OPEM with the pylon gui (top left button, under file usually), but DO NOT select Continuous Shooting (Video Camera Button).
 After you change the settings you want, you can enable Continuous Shooting to see the changes you made. 
 
+Overview: We'll change the camera settings below, but that will only change the settings currently. If the camera is unplugged or the camera PC power is unplugged, it will reset to factory default settings. So after changing settings to what you want, we will then save the settings in a User Set (a configuration containing the settings we want) and then select this new User Set as the default User Set, so that this new user set is loaded by default if the camera is turned off/on or becomes unplugged.
+
+Camera Settings to change (only change the settings mentioned here. Some settings wont be changed at all):
+
+1) Acquistion Control Tab in pylon:
+Shu
+
 Image format Control: While Binning Horizontal Mode and Binning Vertical Mode are set to "Average" Change the Binning Horizontal values to 2. This should change the resolution (width and height in image format control) to 640x512
 
 Acquisition Control: Exposure time is set to 5000.00us
