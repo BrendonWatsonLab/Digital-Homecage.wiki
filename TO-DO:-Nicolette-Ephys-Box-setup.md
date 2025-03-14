@@ -98,7 +98,7 @@ Enable Acquisition: Check this Box/Select this box
 Acquisition Frame Rate: 30 (it will change to slightly above 30)
 
 3) Digital I/O control:
-Line selector: Line 4 
+Line selector: Line 4
 Line mode: Output
 Line Source: Exposure Active
 Line Inverter: Box is CHECKED
