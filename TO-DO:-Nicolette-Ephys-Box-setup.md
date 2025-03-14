@@ -81,20 +81,20 @@ Camera Settings to change (only change the settings mentioned here, and change t
 NOTE: You will have to manually change these setting for each camera. Complete all the steps below for one camera, then move to the next one. 
 
 ### 1) Image format Control: 
-Binning Horizontal Mode: Average</br>
-Binning Horizontal: 2
-Binning Vertical Mode: Average
-Binning Vertical: 2
+Binning Horizontal Mode: Average<br/>
+Binning Horizontal: 2<br/>
+Binning Vertical Mode: Average<br/>
+Binning Vertical: 2<br/>
 This will should change the resolution (width and height in image format control) to 640x512
 If you can't change the binning modes, make sure you DON'T have Continuous Shot active.
 
 2) Acquistion Control Tab in pylon:
-Shutter Mode: Global
-Exposure Auto: Off
-Exposure Mode: Timed
-Exposure Time: 5000.0us (This changes the sensor exposure, but you will have to also play with the lens exposure so that it looks "right" with the box lid close. Err on the side of too bright, vs. not bright enough. The lens exposure is hard to standardize across all the boxes.) 
-Sensor Readout Mode: Normal
-Enable Acquisition: Check this Box/Select this box
+Shutter Mode: Global<br/>
+Exposure Auto: Off<br/>
+Exposure Mode: Timed<br/>
+Exposure Time: 5000.0us (This changes the sensor exposure, but you will have to also play with the lens exposure so that it looks "right" with the box lid close. Err on the side of too bright, vs. not bright enough. The lens exposure is hard to standardize across all the boxes.)<br/>
+Sensor Readout Mode: Normal<br/>
+Enable Acquisition: Check this Box/Select this box<br/>
 Acquisition Frame Rate: 30 (it will change to slightly above 30)
 
 3) Digital I/O control:
