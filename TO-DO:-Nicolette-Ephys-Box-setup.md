@@ -80,7 +80,15 @@ Camera Settings to change (only change the settings mentioned here, and change t
 
 NOTE: You will have to manually change these setting for each camera. Complete all the steps below for one camera, then move to the next one. 
 
-1) Acquistion Control Tab in pylon:
+1)Image format Control: 
+Binning Horizontal Mode: Average
+Binning Horizontal: 2
+Binning Vertical Mode: Average
+Binning Vertical: 2
+This will should change the resolution (width and height in image format control) to 640x512
+If you can't change the binning modes, make sure you DON'T have Continuous Shot active.
+
+2) Acquistion Control Tab in pylon:
 Shutter Mode: Global
 Exposure Auto: Off
 Exposure Mode: Timed
@@ -90,7 +98,7 @@ Enable Acquisition: Check this Box/Select this box
 Acquisition Frame Rate: 30 (it will change to slightly above 30)
 
 
-Image format Control: While Binning Horizontal Mode and Binning Vertical Mode are set to "Average" Change the Binning Horizontal values to 2. This should change the resolution (width and height in image format control) to 640x512
+
 
 Acquisition Control: Exposure time is set to 5000.00us
 Make sure the "Enable Acquisition" Check box is CHECKED. Change Acquisition Frame Rate to 30.
