@@ -80,16 +80,11 @@ Camera Settings to change (only change the settings mentioned here, and change t
 
 NOTE: You will have to manually change these setting for each camera. Complete all the steps below for one camera, then move to the next one. 
 
-1) Image format Control: 
-
+### 1) Image format Control: 
 Binning Horizontal Mode: Average
-
 Binning Horizontal: 2
-
 Binning Vertical Mode: Average
-
 Binning Vertical: 2
-
 This will should change the resolution (width and height in image format control) to 640x512
 If you can't change the binning modes, make sure you DON'T have Continuous Shot active.
 
