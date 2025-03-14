@@ -81,8 +81,7 @@ Camera Settings to change (only change the settings mentioned here, and change t
 NOTE: You will have to manually change these setting for each camera. Complete all the steps below for one camera, then move to the next one. 
 
 ### 1) Image format Control: 
-Binning Horizontal Mode: Average
-
+Binning Horizontal Mode: Average</br>
 Binning Horizontal: 2
 Binning Vertical Mode: Average
 Binning Vertical: 2
