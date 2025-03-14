@@ -98,17 +98,17 @@ Enable Acquisition: Check this Box/Select this box
 Acquisition Frame Rate: 30 (it will change to slightly above 30)
 
 3) Digital I/O control:
-Line selector -> Line 4 
-Line mode -> Output
-Line Source -> Exposure Active
-Line Inverter-> Box is CHECKED
+Line selector: Line 4 
+Line mode: Output
+Line Source: Exposure Active
+Line Inverter: Box is CHECKED
 
 4) User Set Control: Allows you to save these settings, as well as control the default settings that the camera loads when it's unplugged/re-plugged.
 To save the changes I made above to User Set 1 FOR THIS CAMERA ONLY.
-1) User Set Selector -> User Set 1
-2) User Set Default -> User Set 1
-3) User Set Save -> Execute
-4) User Set Load -> Execute
+1) User Set Selector: User Set 1
+2) User Set Default: User Set 1
+3) User Set Save: Execute
+4) User Set Load: Execute
 
 # To activate Streampix:
 
