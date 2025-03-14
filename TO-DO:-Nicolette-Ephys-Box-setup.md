@@ -67,7 +67,7 @@ Cameras must be properly set up with Basler Pylon before they can be used with s
 1) Follow steps 1 and 2 in the ["1) DOWNLOAD BASLER PYLON FIRST:"](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Setting-up-Streampix) found in the "Setting up Streampix" section of the wiki to install the correct version of Basler Pylon.
 
 
-NOTE: PYLON is extremely annoying with regards to how it handles mouse scroll wheel inputs. You could change settings without even noticing while scrolling down a page. DO NOT USE SCROLL WHEEL WHILE CHANGING PYLON SETTINGS.
+NOTE: PYLON is extremely annoying with regards to how it handles mouse scroll wheel inputs. You could change settings without even noticing while scrolling down a page. DO NOT USE MOUSE SCROLL WHEEL WHILE CHANGING PYLON SETTINGS.
 
 Image format Control: While Binning Horizontal Mode and Binning Vertical Mode are set to "Average" Change the Binning Horizontal values to 2. This should change the resolution (width and height in image format control) to 640x512
 
