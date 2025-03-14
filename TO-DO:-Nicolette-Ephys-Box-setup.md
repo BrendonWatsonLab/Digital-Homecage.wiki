@@ -69,6 +69,11 @@ Cameras must be properly set up with Basler Pylon before they can be used with s
 
 NOTE: PYLON is extremely annoying with regards to how it handles mouse scroll wheel inputs. You could change settings without even noticing while scrolling down a page. DO NOT USE MOUSE SCROLL WHEEL WHILE CHANGING PYLON SETTINGS.
 
+Another annoyance with pylon is that the camera must be toggled open to change settings, but the camera must NOT be continuously shooting.
+Toggle Open means the camera is active/on in basler pylon. Continuously Shooting means capturing or "seeing" new frames. If you move your hand in front of the camera, you'll see it when the camera is Continuously Shooting. 
+To change camera settings. Toggle the camera OPEM with the pylon gui (top left button, under file usually), but DO NOT select Continuous Shooting (Video Camera Button).
+After you change the settings you want, you can enable Continuous Shooting to see the changes you made. 
+
 Image format Control: While Binning Horizontal Mode and Binning Vertical Mode are set to "Average" Change the Binning Horizontal values to 2. This should change the resolution (width and height in image format control) to 640x512
 
 Acquisition Control: Exposure time is set to 5000.00us
