@@ -62,7 +62,7 @@ c) White wire (can be labelled as "c"; ex: BB##c): Connects the camera to a GROU
 
 # PYLON SETTINGS (DO THIS FIRST, BEFORE INSTALLING STREAMPIX):
 
-Cameras must be properly set up with Basler Pylon before they can be used with streampix.
+Cameras must be properly set up with Basler Pylon before they can be used with streampix. If you fail to do this, you will have SEVERE AND EXPERIMENT RUINING camera issues when cameras are unplugged/camera computer power is cycled. 
 
 1) Follow steps 1 and 2 in the ["1) DOWNLOAD BASLER PYLON FIRST:"](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Setting-up-Streampix) found in the "Setting up Streampix" section of the wiki to install the correct version of streampix.
 
