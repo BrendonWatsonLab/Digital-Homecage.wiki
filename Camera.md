@@ -44,7 +44,9 @@ Purchase the full version of Bandicam video recording software (~$45; 1 license 
 
 Purchase Streampix8 (~$1495; 4 (or maybe even more) cameras per license/computer.)
 
-# VIDEO RECORDING SETUP (DO THIS FIRST, BEFORE INSTALLING BANDICAM (If you're ok with no frame timestamps ) OR STREAMPIX (Where every frame on video can be timestamped via coupling a GPI line on the camera to a digital in channel on INTAN RHD USB Interface):
+# VIDEO RECORDING SETUP, DO THIS FIRST:
+
+Do this before installing Bandicam (If you're ok with recording video but no frame timestamps ) OR Streampix (Where every frame on a recorded video can be timestamped via coupling a GPIO line on the camera to a digital in channel on INTAN RHD USB Interface):
 
 Cameras must be properly set up with Basler Pylon before they can be used with streampix. If you fail to do this, you will have SEVERE AND EXPERIMENT RUINING camera issues when cameras are unplugged/camera computer power is cycled. 
 
