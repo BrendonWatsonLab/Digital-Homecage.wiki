@@ -44,7 +44,7 @@ Purchase the full version of Bandicam video recording software (~$45; 1 license 
 
 Purchase Streampix8 (~$1495; 4 (or maybe even more) cameras per license/computer.)
 
-# FOR RECORDING FRAME TIMESTAMPS WITH INTAN (VIDEO + EPHYS SYNC) PYLON SETTINGS (DO THIS FIRST, BEFORE INSTALLING STREAMPIX):
+# VIDEO RECORDING SETUP (DO THIS FIRST, BEFORE INSTALLING BANDICAM (<- No timestamps per frame recorded) OR STREAMPIX (<- Every frame is recorded and timestamped via a digital IN channel on INTAN RHD  ):
 
 Cameras must be properly set up with Basler Pylon before they can be used with streampix. If you fail to do this, you will have SEVERE AND EXPERIMENT RUINING camera issues when cameras are unplugged/camera computer power is cycled. 
 
