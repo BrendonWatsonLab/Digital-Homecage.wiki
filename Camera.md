@@ -28,7 +28,7 @@ We will use HomeCageScan (a commercial rodent behavioral analysis software), whi
 
 
 
-### Software/Drivers needed:
+### General Software/Drivers needed (More specific instructions below):
 
 ### 1) DOWNLOAD BASLER PYLON FIRST:
 
