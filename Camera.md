@@ -18,7 +18,7 @@ We will use HomeCageScan (a commercial rodent behavioral analysis software), whi
 
 ***
 
-# Diagrams(for setting up EPHYS syncing):
+# Diagrams(Pins are important for timestamping frames for ephys/behavior coupling):
 
 ![Basler Ace acA1300-200um Pin and Line ](https://user-images.githubusercontent.com/83973317/207491280-e0e9d699-4c69-4da8-9912-59d71e78a25f.png)
 
