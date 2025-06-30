@@ -48,7 +48,7 @@ Purchase Streampix8 (~$1495; 4 (or maybe even more) cameras per license/computer
 
 Do this before installing Bandicam (If you're ok with recording video but no frame timestamps ) OR Streampix (Where every frame on a recorded video can be timestamped via coupling a GPIO line on the camera to a digital in channel on INTAN RHD USB Interface):
 
-Cameras must be properly set up with Basler Pylon before they can be used with streampix. If you fail to do this, you will have SEVERE AND EXPERIMENT RUINING camera issues when cameras are unplugged/camera computer power is cycled. 
+Cameras must be properly set up with Basler Pylon before they can be used with Bandicam or streampix. If you fail to do this, you will have SEVERE AND EXPERIMENT RUINING camera issues when cameras are unplugged/camera computer power is cycled. 
 
 1) Follow steps 1 and 2 in the ["1) DOWNLOAD BASLER PYLON FIRST:"](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Setting-up-Streampix) found in the "Setting up Streampix" section of the wiki to install the correct version of Basler Pylon.
 
