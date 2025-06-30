@@ -36,11 +36,11 @@ a) Download Basler Pylon v.6.2 from here: [https://www.baslerweb.com/en/download
 
 b) Download Basler Pylon runtime from here: [https://www.baslerweb.com/en/downloads/software-downloads/runtime-pylon-6-2-0-windows/](https://www.baslerweb.com/en/downloads/software-downloads/runtime-pylon-6-2-0-windows/)
 
-**For video recording WITHOUT electrophysiology:**
+**For video recording WITHOUT electrophysiology (aka you're not recording the timestamp of each frame):**
 
 Purchase the full version of Bandicam video recording software (~$45; 1 license per camera): [https://www.bandicam.com/](https://www.bandicam.com/)
 
-**For video recording WITH electrophysiology:**
+**For video recording WITH electrophysiology (recording timestamp of each frame:**
 
 Purchase Streampix8 (~$1495; 4 (or maybe even more) cameras per license/computer.)
 
