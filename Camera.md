@@ -46,7 +46,7 @@ b) Download Basler Pylon runtime from here: [https://www.baslerweb.com/en/downlo
 
 Purchase the full version of Bandicam video recording software (~$45; 1 license per camera): [https://www.bandicam.com/](https://www.bandicam.com/)
 
-**For video recording WITH electrophysiology (recording timestamp of each frame):**
+**For video recording WITH electrophysiology (Option 2 or Option 3, aka recording timestamp of each frame via software or via software and hardware, respectively):**
 
 Purchase Streampix8 (~$1495; 4 (or maybe even more) cameras per license/computer.)
 
