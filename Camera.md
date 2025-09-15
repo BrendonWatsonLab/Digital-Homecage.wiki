@@ -102,8 +102,12 @@ To save the changes I made above to User Set 1 FOR THIS CAMERA ONLY.
 3) User Set Save: Execute<br/>
 4) User Set Load: Execute<br/>
 
-# To activate Streampix:
+# To install and activate Streampix:
 
-First Follow instructions [here](https://www.norpix.com/support/wibu.php) to activate the USB dongle key and streampix software. Streampix license MUST be activated before you can actually see the camera feed on streampix software:
+1) Download Streampix USB dongle driver as described in ["2) DOWNLOAD STREAMPIX:"](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Setting-up-Streampix) found in the "Setting up Streampix" section of the wiki to properly download Streampix8.
 
-Then, follow Lezio Bueno's tutorials on setting up the streampix environment: [https://drive.google.com/drive/folders/1UsHu8wqjX_w_g1SUQhUc7NcvFjpvGYbF?usp=sharing](https://drive.google.com/drive/folders/1UsHu8wqjX_w_g1SUQhUc7NcvFjpvGYbF?usp=sharing)
+2) Follow Step c in link above during installation to install Streampix8 with "Timestamp Logger" custom module (for software recording frame times for option 2 and 3).
+
+3) Follow instructions [here](https://www.norpix.com/support/wibu.php) to activate the USB dongle key and streampix software. Streampix license MUST be activated before you can actually see the camera feed on streampix software:
+
+4) Then, follow Lezio Bueno's tutorials on setting up the streampix environment: [https://drive.google.com/drive/folders/1UsHu8wqjX_w_g1SUQhUc7NcvFjpvGYbF?usp=sharing](https://drive.google.com/drive/folders/1UsHu8wqjX_w_g1SUQhUc7NcvFjpvGYbF?usp=sharing)
