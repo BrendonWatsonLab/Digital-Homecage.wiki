@@ -111,3 +111,5 @@ To save the changes I made above to User Set 1 FOR THIS CAMERA ONLY.
 3) Follow instructions [here](https://www.norpix.com/support/wibu.php) to activate the USB dongle key and streampix software. Streampix license MUST be activated before you can actually see the camera feed on streampix software:
 
 4) Then, follow Lezio Bueno's tutorials on setting up the streampix environment: [https://drive.google.com/drive/folders/1UsHu8wqjX_w_g1SUQhUc7NcvFjpvGYbF?usp=sharing](https://drive.google.com/drive/folders/1UsHu8wqjX_w_g1SUQhUc7NcvFjpvGYbF?usp=sharing)
+
+A copy of the manual for streampix8 can be found here: https://www.ads-img.co.jp/wp-content/uploads/StreamPix.pdf
