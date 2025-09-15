@@ -7,7 +7,7 @@ There are 3 possibilities for recording video data:
 
 1) Video Only (Using Bandicam Video Recorder)
 2) Video With Frame Times Captured via Software (Using Streampix8 with the Timestamp Logger Custom Module)
-3) Video With Frame Timestamps Captured via Software and Hardware (Using an Intan RHD USB interface board)
+3) Video With Frame Timestamps Captured via Software and Hardware (Using an Intan RHD USB interface board; For precise electrophysiology alignment)
 
 We will use HomeCageScan (a commercial rodent behavioral analysis software), which uses .mp4 files, to analyze our recorded videos. 
 
