@@ -9,9 +9,9 @@ If you would like assembly and maintenance instructions for the behavioral boxes
 <details>
 <summary> Building Digital Homecages </summary>
 
-* [For Mice](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
+* [For Mice (In Progress)](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Building-Digital-Homecages-for-Mice)
 
-* [For Rats](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Noah-Building-Rat-Boxes)
+* [For Rats (In Progress)](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Noah-Building-Rat-Boxes)
 
 * [Terminology and Nomenclature](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Terminology-and-Nomenclature)
 
