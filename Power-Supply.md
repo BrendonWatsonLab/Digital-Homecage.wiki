@@ -1,5 +1,8 @@
 ## Power Supply Wiring ##
 
+**WARNING: NEVER WORK ON (WIRING, SCREWING/UNSCREWING TERMINALS) WHILE POWER SUPPLY IS POWERED**
+**ALWAYS UNPLUG THE POWER SUPPLY FIRST. NOT DOING SO CAN LEAD TO SERIOUS INJURY**
+
 The power supply for the all mice/rat boxes.
 
 [Purchasing link](https://www.mouser.com/ProductDetail/MEAN-WELL/EDR-75-12?qs=SRYZG9HaIQ0BA9HkWB1QCg%3D%3D&gclid=CjwKCAjwrranBhAEEiwAzbhNtTOUFnVChVewnhd-ZTXas0npwj2sJzGJwu2BASYYl2RzLX598UlCtBoCZZ4QAvD_BwE)
