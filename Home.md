@@ -18,7 +18,7 @@ If you would like assembly and maintenance instructions for the behavioral boxes
 </details>
 
 <details>
-<summary> TODO: Starting an Experiment </summary>
+<summary> Starting an Experiment </summary>
 
 * [For Mice (non-ephys)](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/How-to-begin-non%E2%80%90ephys-boxes)
 
