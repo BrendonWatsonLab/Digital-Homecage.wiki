@@ -36,6 +36,11 @@ If you would like assembly and maintenance instructions for the behavioral boxes
 
 * [For Mice (with ephys headstages)]()
 
+* [For Rats]()
+
+</details>
+
+* TO DO: NOAH Building Rat Boxes(https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Noah-Building-Rat-Boxes)
 
 
 ***
