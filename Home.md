@@ -40,7 +40,6 @@ If you would like assembly and maintenance instructions for the behavioral boxes
 
 </details>
 
-* TO DO: NOAH Building Rat Boxes(https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Noah-Building-Rat-Boxes)
 
 
 ***
