@@ -1,6 +1,6 @@
 Acquisition software: 
-- **Arduino** - triggers food/water dispense based on beambreaks
-- **Labjack** - records food/water beambreak and dispense events.  Also records running wheel and keeps light on 12 hours per day
+- **ArduinoXXXSoftware** - triggers food/water dispense based on beambreaks
+- **LabjackXXXSoftware** - records food/water beambreak and dispense events.  Also records running wheel and keeps light on 12 hours per day
 
 Video software:
 - **Bandicam??** - Acquisition every 4 hours based on using WindowsTaskScheduler
@@ -11,5 +11,5 @@ Video software:
 
 Wrangling code:
 - [Overview/Description of approach](https://docs.google.com/document/d/1YgRCg7dPEeg8C5bJquGabKxEmyOUOG_D/edit?pli=1)
-- Links to intake code
-- Quantificaiton and plotting
+- **Links to intake code**
+- **Quantificaiton and plotting**
