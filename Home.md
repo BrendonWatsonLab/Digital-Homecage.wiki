@@ -1,6 +1,6 @@
 # Behavioral Box Manual
 
-If you would like assembly and maintenance instructions for the behavioral boxes, use the manual found [here](https://docs.google.com/document/d/14hLnbxcqm-GRXY1EY_xHEVHN_Y-aMEx_yyTPBJDkUvk/edit?usp=sharing)!
+If you would like assembly and maintenance instructions for the behavioral boxes, use the manual found **[here]**(https://docs.google.com/document/d/14hLnbxcqm-GRXY1EY_xHEVHN_Y-aMEx_yyTPBJDkUvk/edit?usp=sharing)!
 
 
 
