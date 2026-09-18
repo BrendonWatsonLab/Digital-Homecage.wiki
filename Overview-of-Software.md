@@ -1,0 +1,14 @@
+Acquisition software: 
+- **Arduino** - triggers food/water dispense based on beambreaks
+- **Labjack** - records food/water beambreak and dispense events.  Also records running wheel and keeps light on 12 hours per day
+
+Video software:
+- **Bandicam??** - Acquisition every 4 hours based on using WindowsTaskScheduler
+- HandBrakeBatchBeast - Converts acquired videos to **formatXXX** for Homecage scan
+- HomeCageScan: Purchased from Cleversys
+    - [How to guide] - (https://docs.google.com/document/d/1BIsjZtNsuMaOq5ziumMQjYdiXtC4-UafzV4GktJ9SPc/edit?tab=t.0#heading=h.lfh58akjula0)
+    - [How to video](https://drive.google.com/file/d/17uHlfRMXB4aqPDGcPiSfxbNadX51Lk2n/view?usp=drive_link)
+
+Wrangling code:
+- Links to intake code
+- Quantificaiton and plotting
