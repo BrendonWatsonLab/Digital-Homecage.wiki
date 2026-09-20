@@ -1,5 +1,5 @@
 ## Acquisition software: 
-- **ArduinoXXXSoftware** - triggers food/water dispense based on beambreaks
+- **Arduino Software: [Food_hopper_pho](https://github.com/BrendonWatsonLab/Food_hopper_pho)** - triggers food/water dispense based on beambreaks
 - **LabjackXXXSoftware** - records food/water beambreak and dispense events.  Also records running wheel and keeps light on 12 hours per day
 
 ## Video software:
