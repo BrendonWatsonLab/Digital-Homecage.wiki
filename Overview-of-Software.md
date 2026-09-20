@@ -13,3 +13,6 @@ Wrangling code:
 - [Overview/Description of approach](https://docs.google.com/document/d/1YgRCg7dPEeg8C5bJquGabKxEmyOUOG_D/edit?pli=1)
 - **Links to intake code**
 - **Quantificaiton and plotting**
+
+All DHC software can be found in the DigitalHomecageSoftware repository:
+[DigitalHomecageSoftware](https://github.com/BrendonWatsonLab/DigitalHomeCageSoftware)
