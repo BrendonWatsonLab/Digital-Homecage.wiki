@@ -162,7 +162,8 @@ If you would like __**assembly and maintenance instructions**__ for the behavior
 ***
 
 # Software
-[- Overview of Software](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Overview-of-Software)
+## OVERVIEW OF SOFTWARE
+**[Overview Page](https://github.com/BrendonWatsonLab/Digital-Homecage/wiki/Overview-of-Software)**
 
 [- FoodHopperPho](https://github.com/BrendonWatsonLab/Github-Wiki-Test/wiki/FoodHopperPho)
 
